@@ -80,6 +80,7 @@ const Content = (() => {
     list.className = "project-grid";
     idx.projects.forEach((p) => {
       const card = el("a", { class: "project-card", href: `project.html?id=${encodeURIComponent(p.id)}` });
+      if (p.cover) card.append(el("img", { class: "cover-img", src: p.cover, alt: "", loading: "lazy" }));
       card.append(el("span", { class: "tag-label" }, categoryLabel(gallery, p.category)));
       card.append(el("h3", {}, p.title));
       card.append(el("p", { class: "case-meta" }, [p.location, p.sector].filter(Boolean).join(" · ")));

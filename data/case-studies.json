@@ -95,7 +95,16 @@
         "Bills of materials",
         "RFIs and quality checks"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/banner-ocotillo-medical-center/bmc-01-aerial.webp",
+          "thumb": "assets/images/projects/banner-ocotillo-medical-center/bmc-01-aerial-thumb.webp",
+          "title": "Aerial view at dusk",
+          "description": "Exterior of the medical centre at dusk.",
+          "category": "mepf-bim"
+        }
+      ]
     },
     "honorhealth-sonoran-crossing": {
       "role": "[CONFIRM job title and dates]",
@@ -110,7 +119,88 @@
         "Spool drawings",
         "Fabrication-ready outputs"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/honorhealth-sonoran-crossing/hh-01-exterior.webp",
+          "thumb": "assets/images/projects/honorhealth-sonoran-crossing/hh-01-exterior-thumb.webp",
+          "title": "Exterior: main entrance",
+          "description": "Main building elevation and entrance drive.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/honorhealth-sonoran-crossing/hh-02-building.webp",
+          "thumb": "assets/images/projects/honorhealth-sonoran-crossing/hh-02-building-thumb.webp",
+          "title": "Building exterior",
+          "description": "Exterior elevation. Confirm this photo is from this project before publishing.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/honorhealth-sonoran-crossing/hh-03-lobby.webp",
+          "thumb": "assets/images/projects/honorhealth-sonoran-crossing/hh-03-lobby-thumb.webp",
+          "title": "Main lobby and reception",
+          "description": "Entry lobby with reception desk and feature wall.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/honorhealth-sonoran-crossing/hh-04-operating-room.webp",
+          "thumb": "assets/images/projects/honorhealth-sonoran-crossing/hh-04-operating-room-thumb.webp",
+          "title": "Operating room",
+          "description": "Operating suite with ceiling-mounted surgical lights and imaging displays.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/honorhealth-sonoran-crossing/hh-05-treatment-bays.webp",
+          "thumb": "assets/images/projects/honorhealth-sonoran-crossing/hh-05-treatment-bays-thumb.webp",
+          "title": "Treatment bays",
+          "description": "Curtained treatment bays with numbered positions.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/honorhealth-sonoran-crossing/hh-06-inpatient-room.webp",
+          "thumb": "assets/images/projects/honorhealth-sonoran-crossing/hh-06-inpatient-room-thumb.webp",
+          "title": "Inpatient room",
+          "description": "Patient room with bed-head services and monitoring.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/honorhealth-sonoran-crossing/hh-07-ward-corridor.webp",
+          "thumb": "assets/images/projects/honorhealth-sonoran-crossing/hh-07-ward-corridor-thumb.webp",
+          "title": "Ward corridor and nurse station",
+          "description": "Patient corridor with nurse station and wayfinding.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/honorhealth-sonoran-crossing/hh-08-chilled-water-plant.webp",
+          "thumb": "assets/images/projects/honorhealth-sonoran-crossing/hh-08-chilled-water-plant-thumb.webp",
+          "title": "Chilled water plant",
+          "description": "Chillers with chilled water supply and return pipework.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/honorhealth-sonoran-crossing/hh-09-pump-room.webp",
+          "thumb": "assets/images/projects/honorhealth-sonoran-crossing/hh-09-pump-room-thumb.webp",
+          "title": "Pump room",
+          "description": "Chilled water pumps with valves and controls.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/honorhealth-sonoran-crossing/hh-10-plant-room.webp",
+          "thumb": "assets/images/projects/honorhealth-sonoran-crossing/hh-10-plant-room-thumb.webp",
+          "title": "Mechanical plant room",
+          "description": "Colour-coded services and plant in the mechanical room.",
+          "category": "mepf-bim"
+        }
+      ]
     },
     "five-forks": {
       "role": "Project Manager, 2024 – 2025",
@@ -204,7 +294,56 @@
         "Delivery plan schedule",
         "Task estimates"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/allander-leisure-centre/al-01-gym.png",
+          "thumb": "assets/images/projects/allander-leisure-centre/al-01-gym-thumb.webp",
+          "title": "Fitness gym",
+          "description": "Main fitness floor.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/allander-leisure-centre/al-02-spin-studio.png",
+          "thumb": "assets/images/projects/allander-leisure-centre/al-02-spin-studio-thumb.webp",
+          "title": "Spin studio",
+          "description": "Cycle studio with projected display.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/allander-leisure-centre/al-03-sports-hall.png",
+          "thumb": "assets/images/projects/allander-leisure-centre/al-03-sports-hall-thumb.webp",
+          "title": "Sports hall",
+          "description": "Multi-court sports hall with roof-lit ceiling.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/allander-leisure-centre/al-04-cafe.png",
+          "thumb": "assets/images/projects/allander-leisure-centre/al-04-cafe-thumb.webp",
+          "title": "Café and social space",
+          "description": "Seating area with timber screens and roof light.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/allander-leisure-centre/al-05-atrium.png",
+          "thumb": "assets/images/projects/allander-leisure-centre/al-05-atrium-thumb.webp",
+          "title": "Entrance atrium",
+          "description": "Double-height entrance atrium with feature ceiling lighting.",
+          "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/allander-leisure-centre/al-06-aerial.png",
+          "thumb": "assets/images/projects/allander-leisure-centre/al-06-aerial-thumb.webp",
+          "title": "Aerial exterior view",
+          "description": "Exterior with rooftop solar array and plant.",
+          "category": "mepf-bim"
+        }
+      ]
     },
     "spring-street-residential": {
       "role": "[CONFIRM job title and dates]",

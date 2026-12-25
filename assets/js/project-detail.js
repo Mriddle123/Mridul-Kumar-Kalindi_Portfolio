@@ -36,6 +36,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   hero.append(el("span", { class: "tag-label" }, categoryLabel(gallery, p.category)));
   if (p.status === "placeholder") hero.append(el("span", { class: "badge" }, "Details to confirm"));
   root.append(hero);
+  if (p.cover) root.append(el("img", { class: "detail-cover", src: p.cover, alt: p.title }));
 
   // Body: main content and side panel
   const body = el("div", { class: "detail-body" });

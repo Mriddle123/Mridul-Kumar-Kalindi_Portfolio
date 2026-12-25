@@ -53,7 +53,8 @@
       "category": "shop-drawings",
       "sector": "Healthcare / acute care hospital",
       "status": "placeholder",
-      "summary": "A 240,000 sq ft, four-storey, 124-bed acute care hospital with emergency care, ICU, surgery, cardiac catheterisation, imaging, endoscopy and women's services, with shell space for future expansion."
+      "summary": "A 240,000 sq ft, four-storey, 124-bed acute care hospital with emergency care, ICU, surgery, cardiac catheterisation, imaging, endoscopy and women's services, with shell space for future expansion.",
+      "cover": "assets/images/projects/banner-ocotillo-medical-center/bmc-01-aerial.webp"
     },
     {
       "id": "honorhealth-sonoran-crossing",
@@ -62,7 +63,8 @@
       "category": "shop-drawings",
       "sector": "Healthcare / acute care and ambulatory campus",
       "status": "placeholder",
-      "summary": "Multi-phase acute care hospital and ambulatory medical campus in North Phoenix with operating rooms, ICU, radiology, pharmacy and multi-specialty clinics, engineered for phased growth."
+      "summary": "Multi-phase acute care hospital and ambulatory medical campus in North Phoenix with operating rooms, ICU, radiology, pharmacy and multi-specialty clinics, engineered for phased growth.",
+      "cover": "assets/images/projects/honorhealth-sonoran-crossing/hh-01-exterior.webp"
     },
     {
       "id": "five-forks",
@@ -116,7 +118,8 @@
       "category": "mepf-bim",
       "sector": "Sports complex and community leisure hub",
       "status": "placeholder",
-      "summary": "Multi-million-pound multi-sport leisure and day-care hub for East Dunbartonshire Council, with stacked long-span column-free sports facilities and high-efficiency building services."
+      "summary": "Multi-million-pound multi-sport leisure and day-care hub for East Dunbartonshire Council, with stacked long-span column-free sports facilities and high-efficiency building services.",
+      "cover": "assets/images/projects/allander-leisure-centre/al-06-aerial.png"
     },
     {
       "id": "spring-street-residential",
