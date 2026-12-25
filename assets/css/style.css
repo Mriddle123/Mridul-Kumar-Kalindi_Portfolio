@@ -206,3 +206,15 @@ iframe.doc-preview { width: 100%; height: 420px; border: 1px solid var(--line); 
 .cert-list li:last-child { border-bottom: 0; padding-bottom: 0; }
 .cert-list strong { display: block; font-size: .92rem; font-weight: 600; line-height: 1.35; }
 .cert-meta { display: block; color: var(--muted); font-size: .82rem; margin-top: .15rem; }
+
+/* Grouped employment and promotions */
+.role-list { list-style: none; padding: 0 0 0 1rem; margin: .8rem 0 0; border-left: 2px dashed var(--line); }
+.role-list li.role { position: relative; margin-bottom: 1.2rem; }
+.role-list li.role::before { content: ""; position: absolute; left: -1.38rem; top: .45rem; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+.role-list h4 { margin: 0; font-size: 1rem; color: var(--text); }
+.role-list .meta { margin: .1rem 0 .3rem; }
+.deputation-badge { display: inline-block; font-size: .75rem; font-weight: 600; letter-spacing: .03em; color: #fff; background: var(--accent-2); padding: .2rem .6rem; border-radius: 999px; margin-bottom: .4rem; }
+.role-list ul { padding-left: 1.1rem; }
+
+/* Project year badge */
+.year-badge { display: inline-block; font-size: .75rem; font-weight: 600; color: var(--accent); border: 1px solid var(--accent); padding: .1rem .55rem; border-radius: 999px; margin-bottom: .4rem; }

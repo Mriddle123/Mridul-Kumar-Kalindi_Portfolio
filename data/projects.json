@@ -10,7 +10,9 @@
       "period": "2025 – Present",
       "status": "verified",
       "summary": "Led delivery of 30+ US data centre projects across multiple locations and stages, managing BIM setup and submission planning for ICT coordination models and design drawings.",
-      "cover": "assets/images/projects/google-data-centre/google-dc-aerial.webp"
+      "cover": "assets/images/projects/google-data-centre/google-dc-aerial.webp",
+      "startYear": 2025,
+      "endYear": 2026
     },
     {
       "id": "five-forks",
@@ -21,7 +23,9 @@
       "period": "2025",
       "status": "verified",
       "summary": "Freestanding emergency medical facility requiring high-reliability electrical distribution, low-voltage and telecom infrastructure, and uninterrupted site utilities.",
-      "cover": "assets/images/projects/five-forks/five-forks-exterior.webp"
+      "cover": "assets/images/projects/five-forks/five-forks-exterior.webp",
+      "startYear": 2025,
+      "endYear": 2025
     },
     {
       "id": "avenues-riyadh",
@@ -32,7 +36,9 @@
       "period": "2022 – 2025",
       "status": "verified",
       "summary": "A landmark mixed-use retail and entertainment destination of approximately 1,870,000 m² total built-up area, designed in Salmani architectural style with sustainability features aligned with Saudi Vision 2030.",
-      "cover": "assets/images/projects/avenues-riyadh/avenues-rendering.webp"
+      "cover": "assets/images/projects/avenues-riyadh/avenues-rendering.webp",
+      "startYear": 2022,
+      "endYear": 2025
     },
     {
       "id": "allander-leisure-centre",
@@ -43,7 +49,9 @@
       "period": "2021",
       "status": "verified",
       "summary": "A multi-million-pound multi-sport leisure and day-care hub for East Dunbartonshire Council, with stacked long-span column-free sports facilities and high-efficiency building services.",
-      "cover": "assets/images/projects/allander-leisure-centre/al-06-aerial.png"
+      "cover": "assets/images/projects/allander-leisure-centre/al-06-aerial.png",
+      "startYear": 2021,
+      "endYear": 2021
     },
     {
       "id": "first-light-pavilion",
@@ -54,7 +62,9 @@
       "period": "2021",
       "status": "verified",
       "summary": "A grass-covered monolithic concrete dome at the UNESCO World Heritage Jodrell Bank Observatory, housing an exhibition gallery, an immersive Space Dome and a café.",
-      "cover": "assets/images/projects/first-light-pavilion/first-light-rendering.webp"
+      "cover": "assets/images/projects/first-light-pavilion/first-light-rendering.webp",
+      "startYear": 2021,
+      "endYear": 2021
     },
     {
       "id": "emanuel-community-school",
@@ -65,7 +75,9 @@
       "period": "2020",
       "status": "verified",
       "summary": "An urban community school development in London, adhering to UK BIM standards and tight spatial coordination within a compact footprint.",
-      "cover": "assets/images/projects/emanuel-community-school/emanuel-rendering.webp"
+      "cover": "assets/images/projects/emanuel-community-school/emanuel-rendering.webp",
+      "startYear": 2020,
+      "endYear": 2020
     },
     {
       "id": "mayo-clinic-east-expansion",
@@ -76,7 +88,9 @@
       "period": "2019",
       "status": "verified",
       "summary": "A $142 million, 330,000 sq ft vertical and horizontal hospital and clinic expansion with specialised floors for cardiovascular, neuroscience, transplant and pulmonary programmes, plus expanded surgical suites.",
-      "cover": "assets/images/projects/mayo-clinic-east-expansion/mayo-aerial.webp"
+      "cover": "assets/images/projects/mayo-clinic-east-expansion/mayo-aerial.webp",
+      "startYear": 2019,
+      "endYear": 2019
     },
     {
       "id": "banner-ocotillo-medical-center",
@@ -87,7 +101,9 @@
       "period": "2018",
       "status": "verified",
       "summary": "A 240,000 sq ft, four-storey, 124-bed acute care hospital with emergency care, ICU, surgery, cardiac catheterisation, imaging, endoscopy and women's services, with shell space for future expansion.",
-      "cover": "assets/images/projects/banner-ocotillo-medical-center/bmc-01-aerial.webp"
+      "cover": "assets/images/projects/banner-ocotillo-medical-center/bmc-01-aerial.webp",
+      "startYear": 2018,
+      "endYear": 2018
     },
     {
       "id": "honorhealth-sonoran-crossing",
@@ -98,7 +114,9 @@
       "period": "2018",
       "status": "verified",
       "summary": "A multi-phase acute care hospital and ambulatory medical campus in North Phoenix with operating rooms, ICU, radiology, pharmacy and multi-specialty clinics, engineered for phased growth.",
-      "cover": "assets/images/projects/honorhealth-sonoran-crossing/hh-01-exterior.webp"
+      "cover": "assets/images/projects/honorhealth-sonoran-crossing/hh-01-exterior.webp",
+      "startYear": 2018,
+      "endYear": 2018
     },
     {
       "id": "marianas-high-school",
@@ -109,7 +127,9 @@
       "period": "2018",
       "status": "verified",
       "summary": "A public high school campus in the Pacific region requiring resilient, fabrication-ready MEP systems engineered for local climatic and logistical conditions.",
-      "cover": "assets/images/projects/marianas-high-school/marianas-aerial.webp"
+      "cover": "assets/images/projects/marianas-high-school/marianas-aerial.webp",
+      "startYear": 2018,
+      "endYear": 2018
     },
     {
       "id": "north-stem-high-school",
@@ -120,7 +140,9 @@
       "period": "2018",
       "status": "verified",
       "summary": "A modern STEM-focused secondary school with specialised laboratory, technology and high-efficiency building systems.",
-      "cover": "assets/images/projects/north-stem-high-school/north-stem-rendering.webp"
+      "cover": "assets/images/projects/north-stem-high-school/north-stem-rendering.webp",
+      "startYear": 2018,
+      "endYear": 2018
     },
     {
       "id": "ymca-505-richmond",
@@ -131,7 +153,9 @@
       "period": "2019",
       "status": "verified",
       "summary": "Part of the historic 13-storey Waterworks redevelopment in downtown Toronto, integrating a 54,000 sq ft (5,016 m²) community YMCA centre with residential suites and a public food hall.",
-      "cover": "assets/images/projects/ymca-505-richmond/ymca-exterior.webp"
+      "cover": "assets/images/projects/ymca-505-richmond/ymca-exterior.webp",
+      "startYear": 2019,
+      "endYear": 2019
     },
     {
       "id": "cboe-chicago-hq",
@@ -142,7 +166,9 @@
       "period": "2019",
       "status": "verified",
       "summary": "Headquarters relocation into Chicago's historic Old Post Office redevelopment at 433 W. Van Buren Street, featuring high-density, mission-critical trading and corporate infrastructure.",
-      "cover": "assets/images/projects/cboe-chicago-hq/cboe-exterior.webp"
+      "cover": "assets/images/projects/cboe-chicago-hq/cboe-exterior.webp",
+      "startYear": 2019,
+      "endYear": 2019
     },
     {
       "id": "city-of-rapid-city",
@@ -153,7 +179,9 @@
       "period": "2019",
       "status": "verified",
       "summary": "Residential building development requiring coordinated MEP systems and streamlined construction documentation.",
-      "cover": "assets/images/projects/city-of-rapid-city/rapid-city-rendering.webp"
+      "cover": "assets/images/projects/city-of-rapid-city/rapid-city-rendering.webp",
+      "startYear": 2019,
+      "endYear": 2019
     },
     {
       "id": "ab-group-convenience-store",
@@ -164,7 +192,9 @@
       "period": "2020",
       "status": "verified",
       "summary": "A prototype and model-store rollout framework for UK convenience retail, emphasising repeatable, standardised MEP engineering across multiple store footprints.",
-      "cover": "assets/images/projects/ab-group-convenience-store/ab-exterior.webp"
+      "cover": "assets/images/projects/ab-group-convenience-store/ab-exterior.webp",
+      "startYear": 2020,
+      "endYear": 2020
     },
     {
       "id": "morgen-wonen-woollensbrook",
@@ -175,7 +205,9 @@
       "period": "2020",
       "status": "verified",
       "summary": "A contemporary UK residential development emphasising precision engineering, design validation and standardised building services.",
-      "cover": "assets/images/projects/morgen-wonen-woollensbrook/morgen-rendering.webp"
+      "cover": "assets/images/projects/morgen-wonen-woollensbrook/morgen-rendering.webp",
+      "startYear": 2020,
+      "endYear": 2020
     },
     {
       "id": "spring-street-residential",
@@ -186,7 +218,9 @@
       "period": "2025",
       "status": "verified",
       "summary": "A multi-family residential development requiring coordinated electrical and telecom distribution from site entry through building risers.",
-      "cover": "assets/images/projects/spring-street-residential/spring-street-exterior.webp"
+      "cover": "assets/images/projects/spring-street-residential/spring-street-exterior.webp",
+      "startYear": 2025,
+      "endYear": 2025
     }
   ]
 }

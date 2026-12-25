@@ -1,56 +1,46 @@
 {
-  "_schema": "Entries are in reverse-chronological order.",
+  "_schema": "Employment history. Companies with several roles list them under one heading, newest first.",
   "entries": [
     {
       "company": "Intelligence Consulting Engineers",
-      "title": "Project Manager",
+      "title": "Project Manager / ICT Engineer",
       "location": "Remote, India",
-      "start": "2025",
+      "start": 2025,
       "end": "Present",
       "responsibilities": [
         "Working directly with US clients on multiple Google data centre projects, delivering ICT design, modelling and coordination through to IFC stage.",
         "Rack elevations, fibre and data outlet schedules, structured cabling and network design, delivered as accurate, coordinated and construction-ready outputs."
-      ],
-      "achievements": [],
-      "projects": [
-        "google-data-centre"
       ]
     },
     {
       "company": "Pinnacle Infotech Solutions",
-      "title": "Deputy Manager",
-      "location": "Jaipur, India",
-      "start": "2018",
-      "end": "2025",
-      "responsibilities": [
-        "Dynamic BIM Manager leading a team of MEP BIM specialists delivering complex projects across the UK, US and Middle East.",
-        "Responsible for coordination, clash detection, planning and collaboration, with a focus on quality, efficiency and innovation.",
-        "Skilled in QA, compliance, workflow management and timely delivery of construction-ready BIM outputs."
-      ],
-      "achievements": [],
-      "projects": [
-        "five-forks",
-        "allander-leisure-centre",
-        "first-light-pavilion",
-        "emanuel-community-school",
-        "mayo-clinic-east-expansion",
-        "banner-ocotillo-medical-center"
-      ]
-    },
-    {
-      "company": "Pinnacle Infotech Solutions",
-      "title": "Onsite Lead BIM Coordinator",
-      "location": "Riyadh, KSA",
-      "start": "2022",
-      "end": "2024",
-      "responsibilities": [
-        "Worked directly with Nesma & Partners (Contractor) and project stakeholders as Lead BIM Coordinator (Electrical).",
-        "Led model-based construction, coordination and installation, along with BIM workflows and standardisation.",
-        "Ensured clash-free and compliant designs and supported team training for successful project delivery."
-      ],
-      "achievements": [],
-      "projects": [
-        "avenues-riyadh"
+      "location": "Jaipur, India; Riyadh, Saudi Arabia",
+      "start": 2018,
+      "end": 2025,
+      "roles": [
+        {
+          "title": "Deputy Manager",
+          "location": "Jaipur, India",
+          "start": 2018,
+          "end": 2025,
+          "responsibilities": [
+            "Dynamic BIM Manager leading a team of MEP BIM specialists delivering complex projects across the UK, US and Middle East.",
+            "Responsible for coordination, clash detection, planning and collaboration, with a focus on quality, efficiency and innovation.",
+            "Skilled in QA, compliance, workflow management and timely delivery of construction-ready BIM outputs."
+          ]
+        },
+        {
+          "title": "Onsite Lead BIM Coordinator",
+          "location": "Riyadh, Saudi Arabia",
+          "start": 2022,
+          "end": 2024,
+          "badge": "International onsite deputation: Riyadh, KSA",
+          "responsibilities": [
+            "Worked directly with Nesma & Partners (Contractor) and project stakeholders as Lead BIM Coordinator (Electrical).",
+            "Led model-based construction, coordination and installation, along with BIM workflows and standardisation.",
+            "Ensured clash-free and compliant designs and supported team training for successful project delivery."
+          ]
+        }
       ]
     }
   ]

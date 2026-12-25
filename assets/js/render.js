@@ -39,18 +39,38 @@ const Content = (() => {
     return card;
   }
 
+  const endKey = (e) => (e.end === "Present" ? 9999 : Number(e.end));
+  const byRecent = (a, b) => (endKey(b) - endKey(a)) || (Number(b.start) - Number(a.start));
+
   async function renderTimeline() {
     const data = await getJSON("data/experience.json");
     const list = document.getElementById("timeline");
     if (!data || !list) return;
-    data.entries.forEach((e) => {
+    const addList = (parent, items) => {
+      if (!items || !items.length) return;
+      const ul = el("ul");
+      items.forEach((i) => ul.append(el("li", {}, i)));
+      parent.append(ul);
+    };
+    [...data.entries].sort(byRecent).forEach((e) => {
       const li = el("li");
-      li.append(el("h3", {}, `${e.title} · ${e.company}`));
-      li.append(el("p", { class: "meta" }, `${e.location} · ${e.start} – ${e.end}`));
-      if (e.responsibilities?.length) {
-        const ul = el("ul");
-        e.responsibilities.forEach((i) => ul.append(el("li", {}, i)));
-        li.append(ul);
+      if (e.roles) {
+        li.append(el("h3", {}, e.company));
+        li.append(el("p", { class: "meta" }, `${e.location} · ${e.start} – ${e.end}`));
+        const ol = el("ol", { class: "role-list" });
+        [...e.roles].sort(byRecent).forEach((r) => {
+          const ri = el("li", { class: "role" });
+          ri.append(el("h4", {}, r.title));
+          ri.append(el("p", { class: "meta" }, `${r.location} · ${r.start} – ${r.end}`));
+          if (r.badge) ri.append(el("span", { class: "deputation-badge" }, r.badge));
+          addList(ri, r.responsibilities);
+          ol.append(ri);
+        });
+        li.append(ol);
+      } else {
+        li.append(el("h3", {}, `${e.title} · ${e.company}`));
+        li.append(el("p", { class: "meta" }, `${e.location} · ${e.start} – ${e.end}`));
+        addList(li, e.responsibilities);
       }
       list.append(li);
     });
@@ -78,10 +98,11 @@ const Content = (() => {
     const list = document.getElementById("case-list");
     if (!idx || !list) return;
     list.className = "project-grid";
-    idx.projects.forEach((p) => {
+    sortProjects(idx.projects).forEach((p) => {
       const card = el("a", { class: "project-card", href: `project.html?id=${encodeURIComponent(p.id)}` });
       if (p.cover) card.append(el("img", { class: "cover-img", src: p.cover, alt: "", loading: "lazy" }));
       card.append(el("span", { class: "tag-label" }, categoryLabel(gallery, p.category)));
+      card.append(el("span", { class: "year-badge" }, p.period));
       card.append(el("h3", {}, p.title));
       card.append(el("p", { class: "case-meta" }, [p.period, p.location].filter(Boolean).join(" · ")));
       card.append(el("p", {}, p.summary));
@@ -126,7 +147,10 @@ const Content = (() => {
     draw("all");
   }
 
-  return { el, getJSON, categoryLabel, mediaCard, renderTimeline, renderSkills, renderCases, renderGallery };
+  const sortProjects = (list) =>
+    [...list].sort((a, b) => (b.endYear - a.endYear) || (b.startYear - a.startYear) || a.title.localeCompare(b.title));
+
+  return { el, getJSON, categoryLabel, mediaCard, sortProjects, renderTimeline, renderSkills, renderCases, renderGallery };
 })();
 
 // Disciplines section: one card per discipline with scope and reference standards

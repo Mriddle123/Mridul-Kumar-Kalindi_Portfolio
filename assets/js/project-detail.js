@@ -8,6 +8,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     getJSON("data/projects.json"), getJSON("data/case-studies.json"), getJSON("data/gallery.json"),
   ]);
   if (!idx || !cs) { root.textContent = "Project information is unavailable."; return; }
+  idx.projects = Content.sortProjects(idx.projects);
+  const yr = document.getElementById("year");
+  if (yr) yr.textContent = new Date().getFullYear();
 
   const i = idx.projects.findIndex((p) => p.id === id);
   if (i < 0) {
