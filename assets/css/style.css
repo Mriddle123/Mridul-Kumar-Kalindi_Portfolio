@@ -168,3 +168,26 @@ blockquote { margin: 0; border-left: 3px solid var(--accent-2); padding-left: 1r
 .discipline-card h3 { font-size: 1.05rem; color: var(--accent); margin: 0 0 .5rem; }
 .discipline-card p { font-size: .92rem; color: var(--muted); margin: 0 0 .8rem; }
 .discipline-card .tag-list li { font-size: .78rem; padding: .2rem .55rem; }
+
+/* Stats band */
+.stats-band { padding: 0 0 1rem; }
+.stats { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 1rem; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem 1.4rem; }
+.stat strong { display: block; font-family: var(--serif); font-size: 2rem; color: var(--accent); line-height: 1.1; }
+.stat span { color: var(--muted); font-size: .9rem; }
+
+/* Career journey */
+.journey-item { background: var(--bg); border: 1px solid var(--line); border-left: 3px solid var(--accent-2); border-radius: var(--radius); padding: 1rem 1.3rem; margin-bottom: .9rem; }
+.journey-item summary { cursor: pointer; font-weight: 600; color: var(--text); }
+.journey-body { margin-top: 1rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: .8rem 1.5rem; }
+.journey-field { margin: 0; font-size: .92rem; }
+.journey-field strong { color: var(--accent); }
+.journey-field ul.tag-list { margin-top: .4rem; }
+.journey-field ul.tag-list li { font-size: .78rem; padding: .15rem .55rem; }
+
+/* Scroll reveal (only when JS is active) */
+.js .section { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.js .section.in-view { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .js .section { opacity: 1; transform: none; transition: none; }
+}

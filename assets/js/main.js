@@ -27,3 +27,14 @@ document.addEventListener("DOMContentLoaded", () => {
   Content.renderGallery();
   Content.renderCases();
 });
+
+// Reveal sections on scroll (only when JavaScript is running; respects reduced motion via CSS)
+document.documentElement.classList.add("js");
+document.addEventListener("DOMContentLoaded", () => {
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add("in-view"); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll(".section").forEach((s) => io.observe(s));
+});

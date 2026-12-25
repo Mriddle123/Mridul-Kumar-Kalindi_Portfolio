@@ -148,3 +148,68 @@ const Content = (() => {
   };
   document.addEventListener("DOMContentLoaded", renderServices);
 })();
+
+// Stats band: every figure is computed from the data files, except the US data centre count from the resume
+(() => {
+  const { el, getJSON } = Content;
+  const render = async () => {
+    const [projects, services, journey] = await Promise.all([
+      getJSON("data/projects.json"), getJSON("data/services.json"), getJSON("data/career-timeline.json"),
+    ]);
+    const ul = document.getElementById("stats");
+    if (!ul || !journey) return;
+    const first = journey.years[0].year, last = journey.years[journey.years.length - 1].year;
+    const regions = new Set();
+    journey.years.forEach((y) => y.regions.forEach((r) => regions.add(r)));
+    const items = [
+      [last - first + 1, "Years of BIM delivery"],
+      [services ? services.disciplines.length : "", "Engineering disciplines"],
+      [projects ? projects.projects.length : "", "Portfolio projects"],
+      [regions.size, "Countries and regions"],
+      ["30+", "US data centre projects delivered"],
+    ];
+    items.forEach(([value, label]) => {
+      const li = el("li", { class: "stat" });
+      li.append(el("strong", {}, String(value)), el("span", {}, label));
+      ul.append(li);
+    });
+  };
+  document.addEventListener("DOMContentLoaded", render);
+})();
+
+// Career journey: one expandable entry per year
+(() => {
+  const { el, getJSON } = Content;
+  const field = (label, value) => {
+    const p = el("p", { class: "journey-field" });
+    p.append(el("strong", {}, label + ": "), document.createTextNode(value));
+    return p;
+  };
+  const listField = (label, items) => {
+    if (!items || !items.length) return null;
+    const wrap = el("div", { class: "journey-field" });
+    wrap.append(el("strong", {}, label));
+    const ul = el("ul", { class: "tag-list" });
+    items.forEach((i) => ul.append(el("li", {}, i)));
+    wrap.append(ul);
+    return wrap;
+  };
+  const render = async () => {
+    const data = await getJSON("data/career-timeline.json");
+    const root = document.getElementById("journey-list");
+    if (!data || !root) return;
+    data.years.forEach((y, i) => {
+      const d = el("details", { class: "journey-item" });
+      if (i === data.years.length - 1) d.open = true;
+      d.append(el("summary", {}, `${y.year} · ${y.role} · ${y.region}`));
+      const body = el("div", { class: "journey-body" });
+      body.append(field("Role", y.role), field("Region", y.region), field("Level of detail", y.lod));
+      [listField("Projects", y.projects), listField("Trades", y.trades), listField("Scope of work", y.scope),
+       listField("Software", y.software), listField("Skills", y.skills), listField("Additional tasks", y.tasks)]
+        .filter(Boolean).forEach((n) => body.append(n));
+      d.append(body);
+      root.append(d);
+    });
+  };
+  document.addEventListener("DOMContentLoaded", render);
+})();
