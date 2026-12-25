@@ -1,74 +1,67 @@
 # Mridul Kumar Kalindi – Engineering Portfolio
 
-A static, dependency-free portfolio (HTML, CSS, vanilla JS, JSON). No backend, no build step.
+A static portfolio site built with HTML, CSS and vanilla JavaScript. Content is stored in JSON files, so most updates do not require editing HTML.
 
 ## Structure
 
-| Path | Purpose |
+| Path | Contents |
 |---|---|
-| `index.html` | Single-page site: all sections and anchor navigation |
-| `assets/css/style.css` | Styling, light/dark theme, responsive layout |
-| `assets/js/render.js` | Loads JSON and renders timeline, skills, gallery, case studies |
-| `assets/js/lightbox.js` | Full-screen viewer (images, MP4, YouTube/Vimeo, PDF) |
-| `assets/js/main.js` | Navigation, theme toggle, startup |
-| `data/*.json` | **All editable content.** Edit these, not the HTML |
-| `assets/images`, `assets/videos`, `assets/documents` | Media and downloads |
-| `projects/<project-id>/` | Per-project files (images, drawings, PDFs) |
+| `index.html` | Home page: profile, statistics, about, experience, career journey, disciplines, portfolio gallery, projects, leadership, education, documents, contact |
+| `project.html` | Project detail page, opened as `project.html?id=<project-id>` |
+| `data/projects.json` | Project index shown on the Projects list |
+| `data/case-studies.json` | Detailed record for each project, keyed by the same id |
+| `data/career-timeline.json` | Year-by-year record of roles, regions, projects, standards and tools |
+| `data/experience.json` | Employment history |
+| `data/skills.json` | Skill groups and software |
+| `data/services.json` | Engineering disciplines and reference standards |
+| `data/gallery.json` | Gallery categories |
+| `assets/images/projects/<project-id>/` | Photographs and drawings for each project |
+| `assets/documents/resume/` | Resume PDF |
 
 ## Running locally
 
-JSON files are loaded with `fetch`, so open the site through a local server, not by double-clicking `index.html`:
+The site loads JSON with `fetch`, so it must be served over HTTP rather than opened from disk:
 
 ```bash
-cd portfolio
 python -m http.server 8000
 ```
 
-Then visit http://localhost:8000.
+Open http://localhost:8000.
 
-## Adding content (no HTML editing)
+## Adding or changing a project
 
-1. Put files in the right folder, e.g. `projects/five-forks/bim-plan.jpg`.
-2. Add an entry to `data/projects.json` under `media`:
+1. Add an entry to `data/projects.json` with a unique `id`.
+2. Add a matching entry to `data/case-studies.json` under the same `id`.
+3. Place photographs in `assets/images/projects/<id>/` and reference them in the case study's `media` list:
+
 ```json
-{ "type": "image", "src": "projects/five-forks/bim-plan.jpg", "thumb": "projects/five-forks/bim-plan-thumb.webp",
-  "title": "Electrical room BIM model", "description": "Coordinated model, Revit", "category": "mepf-bim" }
+{ "type": "image", "src": "assets/images/projects/<id>/photo.webp",
+  "thumb": "assets/images/projects/<id>/photo-thumb.webp",
+  "title": "Operating room", "description": "Short caption.", "category": "mepf-bim" }
 ```
-   - `type`: `image`, `video`, `pdf` or `comparison`
-   - Videos: use `"embed": "youtube"` or `"vimeo"` with `"embedId"`, or `"src"` for MP4
+
+   - `type`: `image`, `video` or `pdf`
+   - Videos may use `"embed": "youtube"` or `"vimeo"` with `"embedId"`, or an MP4 `src`
+   - `category` must match an `id` in `data/gallery.json`
    - Add `"download": true` to show a download link
-   - `category` must match an id in `data/gallery.json`
-3. Refresh the page. Missing files show a labelled fallback instead of a broken image.
 
-## Placeholders
+4. Set `cover` in `projects.json` to show a card and header image.
 
-Every item marked `[CONFIRM …]` or `placeholder` needs your real information. Search the code for `CONFIRM` to find them all. Do not publish a placeholder as fact.
+Gallery filters appear only for categories that contain media.
 
-## Deploying to GitHub Pages
+## Updating the resume
 
-1. **Create a GitHub account** at github.com if you do not have one.
-2. **Create a public repository** named `portfolio` (or `<username>.github.io` for a root URL).
-3. **Upload files**: on the repo page, choose *Add file → Upload files*, drag the contents of the `portfolio` folder (not the folder itself), and commit.
-4. **Configure Pages**: *Settings → Pages*. Under *Build and deployment*, set *Source* to *Deploy from a branch*.
-5. **Select the branch**: choose `main` and `/ (root)`, then *Save*.
-6. **Publish**: wait 1–3 minutes. The URL appears at the top of the Pages settings: `https://<username>.github.io/portfolio/`.
-7. **Verify**: open the URL, test every menu link, the theme toggle, a gallery filter, the lightbox, and the resume download on desktop and phone.
-8. **Update later**: upload changed files to the same folder paths (or use `git push` if you use Git). Changes appear within a few minutes.
-9. **Custom domain** (optional): buy a domain, then in *Settings → Pages → Custom domain* enter it. At your registrar, add the DNS records GitHub shows (CNAME to `<username>.github.io` for a subdomain, or A records for the apex domain). Tick *Enforce HTTPS* once it becomes available.
+Replace `assets/documents/resume/Mridul-Kumar-Kalindi-Resume.pdf` with the new file, keeping the same name.
 
-## Storage and privacy
+## Publishing to GitHub Pages
 
-- GitHub repositories are best kept under about 1 GB, with a soft limit of 100 MB per file. **Compress images** (WEBP, around 1600 px wide for galleries) and create thumbnails.
-- **Do not upload large videos.** Host them on YouTube or Vimeo and embed them.
-- For large renderings or PDFs, consider external storage and link to them. **Git LFS** is an option for large binaries, but it has its own bandwidth quotas.
-- **Never commit** confidential client drawings, personal identifiers (date of birth, passport details) or restricted documents. Check each file is authorized for publication. `.gitignore` includes `assets/documents/confidential/` as a guard.
+1. Upload or commit the site files to the repository root.
+2. In the repository, open **Settings → Pages**, select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+3. The site is available at the Pages address shown on that screen, usually `https://<username>.github.io/<repository>/`.
 
-## Deployment checklist
+## Guidelines for media
 
-- [ ] Repo is public and contains `index.html` at the root
-- [ ] Pages source is `main` / root, and the site loads
-- [ ] All nav links scroll to the correct section
-- [ ] Gallery filters and lightbox work; missing files show fallbacks
-- [ ] No `[CONFIRM]` text remains in public content
-- [ ] Resume PDF downloads correctly
-- [ ] Only authorized work samples are published
+- Use optimised WebP or JPEG images, about 1600 px wide for galleries, with thumbnails of about 800 px.
+- Host large videos on YouTube or Vimeo and embed them.
+- Publish only material you are authorised to share, and remove client-identifying details where required.
+- Do not commit personal identifiers such as date of birth or passport details.

@@ -1,23 +1,185 @@
 {
-  "_schema": "Disciplines worked on. standards = internationally recognised references for the discipline; confirm which apply on each project before publishing. projects = project ids from projects.json (optional, fill in when known).",
+  "_schema": "Disciplines worked on. standards = internationally recognised references for the discipline; projects = project ids from projects.json (optional, fill in when known).",
   "disciplines": [
-    { "id": "containment", "name": "Containment", "scope": "Cable tray, ladder and trunking design, sizing and routing for power, ICT and ELV services.", "standards": ["IEC 61537", "BS EN 61537"], "projects": [] },
-    { "id": "power-system", "name": "Power System", "scope": "Low-voltage power distribution, panel and load schedules, single-line and riser diagrams, and voltage drop calculations.", "standards": ["IEC 60364", "BS 7671"], "projects": [] },
-    { "id": "lighting-layout", "name": "Lighting Layout", "scope": "Interior and external lighting layouts, luminaire positioning and illuminance design.", "standards": ["EN 12464-1"], "projects": [] },
-    { "id": "emergency-lighting", "name": "Emergency Lighting", "scope": "Escape route and open-area emergency lighting layouts with luminaire and battery coverage.", "standards": ["EN 1838", "BS 5266-1"], "projects": [] },
-    { "id": "lighting-control", "name": "Lighting Control Layout", "scope": "Lighting control zones, switching and dimming layouts and control device positioning.", "standards": ["IEC 62386", "BS EN 60598"], "projects": [] },
-    { "id": "earthing-lightning", "name": "Earthing and Lightning Protection", "scope": "Earth electrode and equipotential bonding layouts, and lightning protection system design.", "standards": ["IEC 62305", "BS EN 62305", "IEEE 80"], "projects": [] },
-    { "id": "fire-alarm", "name": "Fire Alarm System", "scope": "Detector, call point and sounder layouts with cause-and-effect and cable routing.", "standards": ["BS 5839-1", "EN 54", "NFPA 72"], "projects": [] },
-    { "id": "security-system", "name": "Security System", "scope": "Access control and intruder alarm layouts, device positioning and cabling.", "standards": ["EN 50131", "BS EN 60839"], "projects": [] },
-    { "id": "cctv-system", "name": "CCTV System", "scope": "Camera coverage layouts, recording and network cabling for video surveillance.", "standards": ["EN 50132-7", "BS EN 62676"], "projects": [] },
-    { "id": "ict-structured-cabling", "name": "ICT (Structured Cabling)", "scope": "Structured cabling design covering horizontal and backbone links, fibre routing, data outlets and rack elevations.", "standards": ["ANSI/TIA-568", "ISO/IEC 11801", "EN 50173"], "projects": [] },
-    { "id": "pava", "name": "PAVA System", "scope": "Public address and voice alarm layouts, speaker coverage and cabling for emergency voice communication.", "standards": ["BS 5839-8", "EN 60849"], "projects": [] },
-    { "id": "conduiting", "name": "Conduiting", "scope": "Conduit routing, sizing and containment layouts for electrical and ELV services.", "standards": ["BS 7671", "IEC 61386"], "projects": [] },
-    { "id": "ibms", "name": "IBMS", "scope": "Integrated building management system layouts, linking BMS, security and fire systems.", "standards": ["ISO 16484", "BACnet (ISO 16484-5)"], "projects": [] },
-    { "id": "billing-system", "name": "Billing System", "scope": "Metering and energy billing system design and coordination. Confirm the exact scope of work for each project.", "standards": ["IEC 62053"], "projects": [] },
-    { "id": "electrical-rooms", "name": "Electrical Rooms", "scope": "Electrical room layouts, equipment arrangement, clearances and enlarged room models.", "standards": ["IEC 60364", "BS 7671"], "projects": [] },
-    { "id": "telecom-rooms", "name": "Telecom Rooms", "scope": "Telecom and IDF room layouts, rack arrangement, power and cooling provisions.", "standards": ["ANSI/TIA-942", "EN 50174"], "projects": [] },
-    { "id": "site-utilities", "name": "Site Utilities (Dry and Wet)", "scope": "Dry utilities (power, telecom, gas) and wet utilities (water, drainage) routing and coordination.", "standards": ["BS EN 1610", "BS EN 752"], "projects": [] },
-    { "id": "mep-basics", "name": "Basics of Mechanical and Plumbing", "scope": "Working knowledge of mechanical and plumbing services for multidisciplinary coordination and clash resolution.", "standards": ["ISO 19650 (BIM coordination)"], "projects": [] }
+    {
+      "id": "containment",
+      "name": "Containment",
+      "scope": "Cable tray, ladder and trunking design, sizing and routing for power, ICT and ELV services.",
+      "standards": [
+        "IEC 61537",
+        "BS EN 61537"
+      ],
+      "projects": []
+    },
+    {
+      "id": "power-system",
+      "name": "Power System",
+      "scope": "Low-voltage power distribution, panel and load schedules, single-line and riser diagrams, and voltage drop calculations.",
+      "standards": [
+        "IEC 60364",
+        "BS 7671"
+      ],
+      "projects": []
+    },
+    {
+      "id": "lighting-layout",
+      "name": "Lighting Layout",
+      "scope": "Interior and external lighting layouts, luminaire positioning and illuminance design.",
+      "standards": [
+        "EN 12464-1"
+      ],
+      "projects": []
+    },
+    {
+      "id": "emergency-lighting",
+      "name": "Emergency Lighting",
+      "scope": "Escape route and open-area emergency lighting layouts with luminaire and battery coverage.",
+      "standards": [
+        "EN 1838",
+        "BS 5266-1"
+      ],
+      "projects": []
+    },
+    {
+      "id": "lighting-control",
+      "name": "Lighting Control Layout",
+      "scope": "Lighting control zones, switching and dimming layouts and control device positioning.",
+      "standards": [
+        "IEC 62386",
+        "BS EN 60598"
+      ],
+      "projects": []
+    },
+    {
+      "id": "earthing-lightning",
+      "name": "Earthing and Lightning Protection",
+      "scope": "Earth electrode and equipotential bonding layouts, and lightning protection system design.",
+      "standards": [
+        "IEC 62305",
+        "BS EN 62305",
+        "IEEE 80"
+      ],
+      "projects": []
+    },
+    {
+      "id": "fire-alarm",
+      "name": "Fire Alarm System",
+      "scope": "Detector, call point and sounder layouts with cause-and-effect and cable routing.",
+      "standards": [
+        "BS 5839-1",
+        "EN 54",
+        "NFPA 72"
+      ],
+      "projects": []
+    },
+    {
+      "id": "security-system",
+      "name": "Security System",
+      "scope": "Access control and intruder alarm layouts, device positioning and cabling.",
+      "standards": [
+        "EN 50131",
+        "BS EN 60839"
+      ],
+      "projects": []
+    },
+    {
+      "id": "cctv-system",
+      "name": "CCTV System",
+      "scope": "Camera coverage layouts, recording and network cabling for video surveillance.",
+      "standards": [
+        "EN 50132-7",
+        "BS EN 62676"
+      ],
+      "projects": []
+    },
+    {
+      "id": "ict-structured-cabling",
+      "name": "ICT (Structured Cabling)",
+      "scope": "Structured cabling design covering horizontal and backbone links, fibre routing, data outlets and rack elevations.",
+      "standards": [
+        "ANSI/TIA-568",
+        "ISO/IEC 11801",
+        "EN 50173"
+      ],
+      "projects": []
+    },
+    {
+      "id": "pava",
+      "name": "PAVA System",
+      "scope": "Public address and voice alarm layouts, speaker coverage and cabling for emergency voice communication.",
+      "standards": [
+        "BS 5839-8",
+        "EN 60849"
+      ],
+      "projects": []
+    },
+    {
+      "id": "conduiting",
+      "name": "Conduiting",
+      "scope": "Conduit routing, sizing and containment layouts for electrical and ELV services.",
+      "standards": [
+        "BS 7671",
+        "IEC 61386"
+      ],
+      "projects": []
+    },
+    {
+      "id": "ibms",
+      "name": "IBMS",
+      "scope": "Integrated building management system layouts, linking BMS, security and fire systems.",
+      "standards": [
+        "ISO 16484",
+        "BACnet (ISO 16484-5)"
+      ],
+      "projects": []
+    },
+    {
+      "id": "billing-system",
+      "name": "Billing System",
+      "scope": "Metering and energy billing system design and coordination.",
+      "standards": [
+        "IEC 62053"
+      ],
+      "projects": []
+    },
+    {
+      "id": "electrical-rooms",
+      "name": "Electrical Rooms",
+      "scope": "Electrical room layouts, equipment arrangement, clearances and enlarged room models.",
+      "standards": [
+        "IEC 60364",
+        "BS 7671"
+      ],
+      "projects": []
+    },
+    {
+      "id": "telecom-rooms",
+      "name": "Telecom Rooms",
+      "scope": "Telecom and IDF room layouts, rack arrangement, power and cooling provisions.",
+      "standards": [
+        "ANSI/TIA-942",
+        "EN 50174"
+      ],
+      "projects": []
+    },
+    {
+      "id": "site-utilities",
+      "name": "Site Utilities (Dry and Wet)",
+      "scope": "Dry utilities (power, telecom, gas) and wet utilities (water, drainage) routing and coordination.",
+      "standards": [
+        "BS EN 1610",
+        "BS EN 752"
+      ],
+      "projects": []
+    },
+    {
+      "id": "mep-basics",
+      "name": "Basics of Mechanical and Plumbing",
+      "scope": "Working knowledge of mechanical and plumbing services for multidisciplinary coordination and clash resolution.",
+      "standards": [
+        "ISO 19650 (BIM coordination)"
+      ],
+      "projects": []
+    }
   ]
 }

@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   const [idx, cs, gallery] = await Promise.all([
     getJSON("data/projects.json"), getJSON("data/case-studies.json"), getJSON("data/gallery.json"),
   ]);
-  if (!idx || !cs) { root.textContent = "Could not load project data."; return; }
+  if (!idx || !cs) { root.textContent = "Project information is unavailable."; return; }
 
   const i = idx.projects.findIndex((p) => p.id === id);
   if (i < 0) {
@@ -32,19 +32,17 @@ document.addEventListener("DOMContentLoaded", async () => {
   const hero = el("header", { class: "detail-hero" });
   hero.append(el("a", { class: "tag-label", href: "index.html#projects" }, "← All projects"));
   hero.append(el("h1", {}, p.title));
-  hero.append(el("p", { class: "case-meta" }, [p.location, p.sector].filter(Boolean).join(" · ")));
+  hero.append(el("p", { class: "case-meta" }, [p.period, p.location].filter(Boolean).join(" · ")));
   hero.append(el("span", { class: "tag-label" }, categoryLabel(gallery, p.category)));
-  if (p.status === "placeholder") hero.append(el("span", { class: "badge" }, "Details to confirm"));
   root.append(hero);
   if (p.cover) root.append(el("img", { class: "detail-cover", src: p.cover, alt: p.title }));
 
-  // Body: main content and side panel
+  // Main content and side panel
   const body = el("div", { class: "detail-body" });
   const main = el("div");
   main.append(el("h3", {}, "Overview"), el("p", {}, p.summary));
   if (c.role) main.append(el("h3", {}, "My role"), el("p", {}, c.role));
-  if (c.standards) main.append(el("h3", {}, "BIM scope and standards"), el("p", {}, c.standards));
-  [listBlock("Scope of work", c.scope), listBlock("Engineering challenges", c.challenges), listBlock("Deliverables", c.deliverables)]
+  [listBlock("Responsibilities", c.responsibilities), listBlock("Engineering challenges", c.challenges), listBlock("Deliverables", c.deliverables)]
     .filter(Boolean).forEach((n) => main.append(n));
 
   const side = el("aside", { class: "detail-side" });
@@ -53,27 +51,28 @@ document.addEventListener("DOMContentLoaded", async () => {
   const dl = el("ul");
   dl.append(el("li", {}, `Location: ${p.location}`));
   if (p.sector) dl.append(el("li", {}, `Sector: ${p.sector}`));
-  dl.append(el("li", {}, `Category: ${categoryLabel(gallery, p.category)}`));
-  if (c.role) dl.append(el("li", {}, `Role: ${c.role}`));
+  if (c.lod) dl.append(el("li", {}, `Level of detail: ${c.lod}`));
+  if (c.standards) dl.append(el("li", {}, `Standards: ${c.standards}`));
   card.append(dl);
+  if (c.trades?.length) { card.append(el("h4", {}, "Trades")); const t = el("ul", { class: "tag-list" }); c.trades.forEach((x) => t.append(el("li", {}, x))); card.append(t); }
+  if (c.bim_scope?.length) { card.append(el("h4", {}, "BIM scope")); const t = el("ul", { class: "tag-list" }); c.bim_scope.forEach((x) => t.append(el("li", {}, x))); card.append(t); }
+  if (c.software?.length) { card.append(el("h4", {}, "Software")); const t = el("ul", { class: "tag-list" }); c.software.forEach((x) => t.append(el("li", {}, x))); card.append(t); }
   side.append(card);
   body.append(main, side);
   root.append(body);
 
-  // Media for this project
+  // Photographs and drawings (section appears only when media exists)
   const items = c.media || [];
-  const mediaWrap = el("section", { class: "detail-media" });
-  mediaWrap.append(el("h3", { class: "sub-title" }, "Images, drawings and renderings"));
-  if (!items.length) {
-    mediaWrap.append(el("p", { class: "empty-note" }, "No media added yet. Add items under this project id in data/case-studies.json."));
-  } else {
+  if (items.length) {
+    const mediaWrap = el("section", { class: "detail-media" });
+    mediaWrap.append(el("h3", { class: "sub-title" }, "Photographs and drawings"));
     const grid = el("div", { class: "gallery" });
     items.forEach((m, n) => grid.append(mediaCard(m, () => Lightbox.open(items, n))));
     mediaWrap.append(grid);
+    root.append(mediaWrap);
   }
-  root.append(mediaWrap);
 
-  // Previous / next navigation across all projects
+  // Previous / next navigation
   const pager = el("nav", { class: "pager", "aria-label": "Project navigation" });
   const prev = idx.projects[i - 1], next = idx.projects[i + 1];
   pager.append(prev ? el("a", { class: "btn", href: `project.html?id=${prev.id}` }, `← ${prev.title}`) : el("span"));

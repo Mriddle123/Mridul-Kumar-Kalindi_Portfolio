@@ -25,10 +25,10 @@ const Content = (() => {
     const src = m.thumb || (m.type === "image" ? m.src : null);
     if (src) {
       const img = el("img", { src, alt: m.title || "", loading: "lazy" });
-      img.onerror = () => { img.remove(); thumb.textContent = m.type.toUpperCase() + " file missing"; };
+      img.onerror = () => { img.remove(); thumb.textContent = "Preview unavailable"; };
       thumb.append(img);
     } else {
-      thumb.textContent = `${m.type.toUpperCase()} preview`;
+      thumb.textContent = "Preview unavailable";
     }
     const info = el("div", { class: "info" });
     if (projectLabel) info.append(el("small", {}, projectLabel));
@@ -83,10 +83,9 @@ const Content = (() => {
       if (p.cover) card.append(el("img", { class: "cover-img", src: p.cover, alt: "", loading: "lazy" }));
       card.append(el("span", { class: "tag-label" }, categoryLabel(gallery, p.category)));
       card.append(el("h3", {}, p.title));
-      card.append(el("p", { class: "case-meta" }, [p.location, p.sector].filter(Boolean).join(" · ")));
+      card.append(el("p", { class: "case-meta" }, [p.period, p.location].filter(Boolean).join(" · ")));
       card.append(el("p", {}, p.summary));
-      if (p.status === "placeholder") card.append(el("span", { class: "badge" }, "Details to confirm"));
-      card.append(el("span", { class: "read-more" }, "View project →"));
+            card.append(el("span", { class: "read-more" }, "View project →"));
       list.append(card);
     });
   }
@@ -107,7 +106,7 @@ const Content = (() => {
       grid.innerHTML = "";
       const items = catId === "all" ? allMedia : allMedia.filter((m) => m.category === catId);
       if (!items.length) {
-        grid.append(el("p", { class: "empty-note" }, "No media added to this category yet. Add items in data/case-studies.json."));
+        grid.append(el("p", { class: "empty-note" }, "Nothing to show in this category yet."));
         return;
       }
       items.forEach((m, i) => grid.append(mediaCard(m, () => Lightbox.open(items, i), m.project)));
@@ -123,7 +122,7 @@ const Content = (() => {
       return b;
     };
     filters.append(makeBtn("all", "All"));
-    gallery.categories.forEach((c) => filters.append(makeBtn(c.id, c.label)));
+    gallery.categories.filter((c) => allMedia.some((m) => m.category === c.id)).forEach((c) => filters.append(makeBtn(c.id, c.label)));
     draw("all");
   }
 
@@ -162,7 +161,7 @@ const Content = (() => {
     const regions = new Set();
     journey.years.forEach((y) => y.regions.forEach((r) => regions.add(r)));
     const items = [
-      [last - first + 1, "Years of BIM delivery"],
+      ["8+", "Years of BIM delivery"],
       [services ? services.disciplines.length : "", "Engineering disciplines"],
       [projects ? projects.projects.length : "", "Portfolio projects"],
       [regions.size, "Countries and regions"],

@@ -1,13 +1,37 @@
 {
   "_schema": "categories: [{ id, label }]. Projects reference a category id. Add new categories here only.",
   "categories": [
-    { "id": "data-centre", "label": "Data Centre & ICT" },
-    { "id": "electrical", "label": "Electrical Engineering" },
-    { "id": "elv", "label": "ELV & Low-Voltage" },
-    { "id": "mepf-bim", "label": "MEPF BIM Coordination" },
-    { "id": "underground", "label": "Underground Infrastructure" },
-    { "id": "bim-docs", "label": "BIM Modelling & Documentation" },
-    { "id": "shop-drawings", "label": "Shop Drawings" },
-    { "id": "automation", "label": "BIM Automation" }
+    {
+      "id": "data-centre",
+      "label": "Data Centre & ICT"
+    },
+    {
+      "id": "electrical",
+      "label": "Electrical Engineering"
+    },
+    {
+      "id": "elv",
+      "label": "ELV & Low-Voltage"
+    },
+    {
+      "id": "mepf-bim",
+      "label": "MEPF BIM Coordination"
+    },
+    {
+      "id": "underground",
+      "label": "Underground Infrastructure"
+    },
+    {
+      "id": "bim-docs",
+      "label": "BIM Modelling & Documentation"
+    },
+    {
+      "id": "shop-drawings",
+      "label": "Shop Drawings"
+    },
+    {
+      "id": "automation",
+      "label": "BIM Automation"
+    }
   ]
 }

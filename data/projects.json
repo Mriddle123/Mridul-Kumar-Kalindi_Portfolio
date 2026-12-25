@@ -1,49 +1,75 @@
 {
-  "_schema": "Project index: one entry per project, shown on the Projects list. Set status to 'verified' once confirmed. summary is the short card text.",
+  "_schema": "One entry per project, shown on the Projects list and as the header of each project page.",
   "projects": [
+    {
+      "id": "google-data-centre",
+      "title": "Google Data Centre Projects",
+      "location": "United States",
+      "category": "data-centre",
+      "sector": "Data centre",
+      "period": "2025 – Present",
+      "status": "verified",
+      "summary": "Led delivery of 30+ US data centre projects across multiple locations and stages, managing BIM setup and submission planning for ICT coordination models and design drawings."
+    },
+    {
+      "id": "five-forks",
+      "title": "Five Forks Emergency Centre",
+      "location": "South Carolina, USA",
+      "category": "mepf-bim",
+      "sector": "Healthcare – emergency medical facility",
+      "period": "2025",
+      "status": "verified",
+      "summary": "Freestanding emergency medical facility requiring high-reliability electrical distribution, low-voltage and telecom infrastructure, and uninterrupted site utilities."
+    },
     {
       "id": "avenues-riyadh",
       "title": "The Avenues – Riyadh",
-      "location": "Riyadh, KSA",
+      "location": "Riyadh, Kingdom of Saudi Arabia",
       "category": "mepf-bim",
-      "sector": "Mixed-use / mega retail complex",
+      "sector": "Mixed-use – mega retail complex",
+      "period": "2022 – 2025",
       "status": "verified",
-      "summary": "Landmark mixed-use retail and entertainment destination of approximately 1,870,000 m² total built-up area, designed in Salmani architectural style with sustainability features aligned with Saudi Vision 2030."
+      "summary": "A landmark mixed-use retail and entertainment destination of approximately 1,870,000 m² total built-up area, designed in Salmani architectural style with sustainability features aligned with Saudi Vision 2030."
     },
     {
-      "id": "ymca-505-richmond",
-      "title": "YMCA 505 Richmond (Waterworks Redevelopment)",
-      "location": "Toronto, Ontario, Canada",
+      "id": "allander-leisure-centre",
+      "title": "Allander Leisure Centre",
+      "location": "Bearsden, Scotland, UK",
       "category": "mepf-bim",
-      "sector": "Mixed-use: community recreation, residential and commercial",
-      "status": "placeholder",
-      "summary": "Part of the historic 13-storey Waterworks redevelopment in downtown Toronto, integrating a 54,000 sq ft (5,016 m²) community YMCA centre with residential suites and a public food hall."
+      "sector": "Sports complex – community leisure hub",
+      "period": "2021",
+      "status": "verified",
+      "summary": "A multi-million-pound multi-sport leisure and day-care hub for East Dunbartonshire Council, with stacked long-span column-free sports facilities and high-efficiency building services.",
+      "cover": "assets/images/projects/allander-leisure-centre/al-06-aerial.png"
     },
     {
-      "id": "cboe-chicago-hq",
-      "title": "Cboe Global Markets Headquarters Relocation",
-      "location": "Chicago, Illinois, USA",
-      "category": "mepf-bim",
-      "sector": "Commercial / corporate headquarters",
-      "status": "placeholder",
-      "summary": "Headquarters relocation into Chicago's historic Old Post Office redevelopment at 433 W. Van Buren Street, featuring high-density, mission-critical trading and corporate infrastructure."
-    },
-    {
-      "id": "ab-group-convenience-store",
-      "title": "AB Group: Convenience Co-op Model Store",
-      "location": "Manchester, United Kingdom",
+      "id": "first-light-pavilion",
+      "title": "First Light Pavilion (Jodrell Bank Observatory)",
+      "location": "Cheshire, United Kingdom",
       "category": "electrical",
-      "sector": "Commercial / retail standardisation",
-      "status": "placeholder",
-      "summary": "Prototype and model-store rollout framework for UK convenience retail, emphasising repeatable, standardised MEP engineering across multiple store footprints."
+      "sector": "Cultural – museum and exhibition pavilion",
+      "period": "2021",
+      "status": "verified",
+      "summary": "A grass-covered monolithic concrete dome at the UNESCO World Heritage Jodrell Bank Observatory, housing an exhibition gallery, an immersive Space Dome and a café."
+    },
+    {
+      "id": "emanuel-community-school",
+      "title": "Emmanuel Community School",
+      "location": "London, United Kingdom",
+      "category": "electrical",
+      "sector": "Education – primary school",
+      "period": "2020",
+      "status": "verified",
+      "summary": "An urban community school development in London, adhering to UK BIM standards and tight spatial coordination within a compact footprint."
     },
     {
       "id": "mayo-clinic-east-expansion",
       "title": "Mayo Clinic East Expansion",
       "location": "Phoenix, Arizona, USA",
       "category": "shop-drawings",
-      "sector": "Healthcare / acute care and clinical expansion",
-      "status": "placeholder",
+      "sector": "Healthcare – acute care and clinical expansion",
+      "period": "2019",
+      "status": "verified",
       "summary": "A $142 million, 330,000 sq ft vertical and horizontal hospital and clinic expansion with specialised floors for cardiovascular, neuroscience, transplant and pulmonary programmes, plus expanded surgical suites."
     },
     {
@@ -51,8 +77,9 @@
       "title": "Banner Ocotillo Medical Center",
       "location": "Chandler (Phoenix Metro), Arizona, USA",
       "category": "shop-drawings",
-      "sector": "Healthcare / acute care hospital",
-      "status": "placeholder",
+      "sector": "Healthcare – acute care hospital",
+      "period": "2018",
+      "status": "verified",
       "summary": "A 240,000 sq ft, four-storey, 124-bed acute care hospital with emergency care, ICU, surgery, cardiac catheterisation, imaging, endoscopy and women's services, with shell space for future expansion.",
       "cover": "assets/images/projects/banner-ocotillo-medical-center/bmc-01-aerial.webp"
     },
@@ -60,102 +87,92 @@
       "id": "honorhealth-sonoran-crossing",
       "title": "HonorHealth Sonoran Crossing Medical Center",
       "location": "Phoenix, Arizona, USA",
-      "category": "shop-drawings",
-      "sector": "Healthcare / acute care and ambulatory campus",
-      "status": "placeholder",
-      "summary": "Multi-phase acute care hospital and ambulatory medical campus in North Phoenix with operating rooms, ICU, radiology, pharmacy and multi-specialty clinics, engineered for phased growth.",
-      "cover": "assets/images/projects/honorhealth-sonoran-crossing/hh-01-exterior.webp"
-    },
-    {
-      "id": "five-forks",
-      "title": "Five Forks Emergency Centre",
-      "location": "South Carolina, USA",
       "category": "mepf-bim",
-      "sector": "Healthcare / emergency medical facility",
-      "status": "placeholder",
-      "summary": "Freestanding emergency medical facility requiring high-reliability electrical distribution, low-voltage and telecom infrastructure, and uninterrupted site utilities."
+      "sector": "Healthcare – acute care and ambulatory campus",
+      "period": "2018",
+      "status": "verified",
+      "summary": "A multi-phase acute care hospital and ambulatory medical campus in North Phoenix with operating rooms, ICU, radiology, pharmacy and multi-specialty clinics, engineered for phased growth.",
+      "cover": "assets/images/projects/honorhealth-sonoran-crossing/hh-01-exterior.webp"
     },
     {
       "id": "marianas-high-school",
       "title": "Marianas High School",
       "location": "Saipan, Northern Mariana Islands, USA",
       "category": "mepf-bim",
-      "sector": "Education / secondary school",
-      "status": "placeholder",
-      "summary": "Public high school campus in the Pacific region requiring resilient, fabrication-ready MEP systems engineered for local climate and logistics."
+      "sector": "Education – secondary school",
+      "period": "2018",
+      "status": "verified",
+      "summary": "A public high school campus in the Pacific region requiring resilient, fabrication-ready MEP systems engineered for local climatic and logistical conditions."
     },
     {
       "id": "north-stem-high-school",
       "title": "North STEM High School",
       "location": "Georgia, USA",
       "category": "shop-drawings",
-      "sector": "Education / STEM high school",
-      "status": "placeholder",
-      "summary": "Modern STEM-focused secondary school with specialised laboratory, technology and high-efficiency building systems."
+      "sector": "Education – STEM high school",
+      "period": "2018",
+      "status": "verified",
+      "summary": "A modern STEM-focused secondary school with specialised laboratory, technology and high-efficiency building systems."
     },
     {
-      "id": "emanuel-community-school",
-      "title": "Emanuel Community School",
-      "location": "London, United Kingdom",
-      "category": "electrical",
-      "sector": "Education / primary school",
-      "status": "placeholder",
-      "summary": "Urban community school development in London adhering to UK BIM standards and tight spatial coordination within a compact footprint."
-    },
-    {
-      "id": "first-light-pavilion",
-      "title": "First Light Pavilion (Jodrell Bank Observatory)",
-      "location": "Cheshire, United Kingdom",
-      "category": "electrical",
-      "sector": "Cultural / museum and exhibition pavilion",
-      "status": "placeholder",
-      "summary": "Grass-covered monolithic concrete dome at the UNESCO World Heritage Jodrell Bank Observatory, housing an exhibition gallery, an immersive Space Dome and a café."
-    },
-    {
-      "id": "allander-leisure-centre",
-      "title": "Allander Leisure Centre",
-      "location": "Bearsden, Scotland, United Kingdom",
+      "id": "ymca-505-richmond",
+      "title": "YMCA 505 Richmond (Waterworks Redevelopment)",
+      "location": "Toronto, Ontario, Canada",
       "category": "mepf-bim",
-      "sector": "Sports complex and community leisure hub",
-      "status": "placeholder",
-      "summary": "Multi-million-pound multi-sport leisure and day-care hub for East Dunbartonshire Council, with stacked long-span column-free sports facilities and high-efficiency building services.",
-      "cover": "assets/images/projects/allander-leisure-centre/al-06-aerial.png"
+      "sector": "Mixed-use – community recreation, residential and commercial",
+      "period": "2019",
+      "status": "verified",
+      "summary": "Part of the historic 13-storey Waterworks redevelopment in downtown Toronto, integrating a 54,000 sq ft (5,016 m²) community YMCA centre with residential suites and a public food hall."
     },
     {
-      "id": "spring-street-residential",
-      "title": "Spring Street Residential",
-      "location": "North Carolina, USA",
-      "category": "underground",
-      "sector": "Residential / multi-family development",
-      "status": "placeholder",
-      "summary": "Multi-family residential development requiring coordinated electrical and telecom distribution from site entry through building risers."
+      "id": "cboe-chicago-hq",
+      "title": "CBOE Global Markets Headquarters Relocation",
+      "location": "Chicago, Illinois, USA",
+      "category": "mepf-bim",
+      "sector": "Commercial – corporate headquarters",
+      "period": "2019",
+      "status": "verified",
+      "summary": "Headquarters relocation into Chicago's historic Old Post Office redevelopment at 433 W. Van Buren Street, featuring high-density, mission-critical trading and corporate infrastructure."
     },
     {
       "id": "city-of-rapid-city",
       "title": "City of Rapid City",
-      "location": "South Dakota, USA",
+      "location": "Rapid City, South Dakota, USA",
       "category": "mepf-bim",
-      "sector": "Residential / municipal development",
-      "status": "placeholder",
+      "sector": "Residential – municipal development",
+      "period": "2019",
+      "status": "verified",
       "summary": "Residential building development requiring coordinated MEP systems and streamlined construction documentation."
+    },
+    {
+      "id": "ab-group-convenience-store",
+      "title": "AB Group: Convenience Co-op Model Store",
+      "location": "Manchester, United Kingdom",
+      "category": "electrical",
+      "sector": "Commercial – retail standardisation",
+      "period": "2020",
+      "status": "verified",
+      "summary": "A prototype and model-store rollout framework for UK convenience retail, emphasising repeatable, standardised MEP engineering across multiple store footprints."
     },
     {
       "id": "morgen-wonen-woollensbrook",
       "title": "Morgen Wonen Woollensbrook",
       "location": "Toddington, United Kingdom",
       "category": "electrical",
-      "sector": "Residential / modern methods of construction (MMC)",
-      "status": "placeholder",
-      "summary": "Contemporary UK residential development emphasising precision engineering, design validation and standardised building services."
+      "sector": "Residential – modern methods of construction (MMC)",
+      "period": "2020",
+      "status": "verified",
+      "summary": "A contemporary UK residential development emphasising precision engineering, design validation and standardised building services."
     },
     {
-      "id": "google-data-centre",
-      "title": "Google Data Centre Projects",
-      "location": "United States (client projects)",
-      "category": "data-centre",
-      "sector": "Data centre",
+      "id": "spring-street-residential",
+      "title": "Spring Street Residential",
+      "location": "North Carolina, USA",
+      "category": "underground",
+      "sector": "Residential – multi-family development",
+      "period": "2025",
       "status": "verified",
-      "summary": "Led delivery of 30+ US data centre projects across multiple locations and stages, managing BIM setup and submission planning for ICT coordination models and design drawings."
+      "summary": "A multi-family residential development requiring coordinated electrical and telecom distribution from site entry through building risers."
     }
   ]
 }

@@ -27,10 +27,10 @@ const Lightbox = (() => {
     if (!m) return;
     content().innerHTML = m.src || m.embedId
       ? embedHTML(m)
-      : `<p>File not yet added: ${m.title || "untitled"}</p>`;
+      : `<p>File unavailable.</p>`;
     const img = content().querySelector("img");
     if (img) {
-      img.addEventListener("error", () => { img.replaceWith(Object.assign(document.createElement("p"), { textContent: "Image file missing." })); });
+      img.addEventListener("error", () => { img.replaceWith(Object.assign(document.createElement("p"), { textContent: "Image unavailable." })); });
       img.addEventListener("click", () => img.classList.toggle("zoomed"));
     }
     const dl = m.download && m.src ? ` · <a href="${m.src}" download style="color:#d4b483">Download</a>` : "";

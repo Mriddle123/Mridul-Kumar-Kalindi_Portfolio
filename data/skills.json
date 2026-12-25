@@ -1,20 +1,156 @@
 {
-  "_schema": "Source: Summary_Table.xlsx (Work Profile, Soft Skills, Software) and Latest Resume. Groups and tools can be edited here.",
+  "_schema": "xlsx (Work Profile, Soft Skills, Software) and Latest Resume. Groups and tools can be edited here.",
   "groups": [
-    { "name": "Electrical Engineering", "items": ["Power systems", "Panel and load schedules", "Single-line and riser diagrams", "Voltage drop calculation", "Phase balancing", "Lighting layout and lighting control", "Emergency lighting", "Earthing and lightning protection", "Containment sizing", "Electrical circuiting", "Electrical room and utility layouts"] },
-    { "name": "ELV & Security", "items": ["Fire alarm systems", "Security systems", "CCTV", "PAVA (public address and voice alarm)", "IBMS input/output matrix", "Conduiting and embedded conduit shopdrawings"] },
-    { "name": "ICT & Telecom", "items": ["Structured cabling and interface matrix", "Rack elevations", "IDF enlarged rooms", "Telecom rooms", "Fibre and data outlet schedules", "Network device planning"] },
-    { "name": "Data Centre Infrastructure", "items": ["ICT design through IFC stage", "Network design", "Structured cabling coordination"] },
-    { "name": "MEP BIM & Coordination", "items": ["3D modelling", "Dynamic blocks and parametric families", "Clash coordination and clash reports", "Shopdrawings: sleeve, spool and hanger", "Installation detail drawings", "As-built drawings", "Design validation", "Builders' works drawings", "Basics of mechanical and plumbing"] },
-    { "name": "BIM Delivery & Documentation", "items": ["BIM Execution Plan (BEP) creation", "Common Data Environment (CDE)", "COBie", "BIM estimation and bill of quantities", "RFI creation and issue reports", "Submission, quality and specification checklists", "Minutes of meetings", "Weekly and monthly status reports"] },
-    { "name": "Project Management & Leadership", "items": ["Team and project management", "Project estimation and resource allocation", "Hours and resource planning", "Client and stakeholder communication", "Conflict management and negotiation", "Constructability and value engineering", "Invoicing"] },
-    { "name": "BIM Automation & Data", "items": ["Dynamo scripting", "Power BI reporting", "Data management"] },
-    { "name": "Professional Skills", "items": ["Critical thinking and attention to detail", "Professionalism and ethics", "Innovation and adaptability", "Collaboration in BIM/MEP context", "Time management and problem solving", "Communication and interpersonal skills"] }
+    {
+      "name": "Electrical Engineering",
+      "items": [
+        "Power systems",
+        "Panel and load schedules",
+        "Single-line and riser diagrams",
+        "Voltage drop calculation",
+        "Phase balancing",
+        "Lighting layout and lighting control",
+        "Emergency lighting",
+        "Earthing and lightning protection",
+        "Containment sizing",
+        "Electrical circuiting",
+        "Electrical room and utility layouts"
+      ]
+    },
+    {
+      "name": "ELV & Security",
+      "items": [
+        "Fire alarm systems",
+        "Security systems",
+        "CCTV",
+        "PAVA (public address and voice alarm)",
+        "IBMS input/output matrix",
+        "Conduiting and embedded conduit shopdrawings"
+      ]
+    },
+    {
+      "name": "ICT & Telecom",
+      "items": [
+        "Structured cabling and interface matrix",
+        "Rack elevations",
+        "IDF enlarged rooms",
+        "Telecom rooms",
+        "Fibre and data outlet schedules",
+        "Network device planning"
+      ]
+    },
+    {
+      "name": "Data Centre Infrastructure",
+      "items": [
+        "ICT design through IFC stage",
+        "Network design",
+        "Structured cabling coordination"
+      ]
+    },
+    {
+      "name": "MEP BIM & Coordination",
+      "items": [
+        "3D modelling",
+        "Dynamic blocks and parametric families",
+        "Clash coordination and clash reports",
+        "Shopdrawings: sleeve, spool and hanger",
+        "Installation detail drawings",
+        "As-built drawings",
+        "Design validation",
+        "Builders' works drawings",
+        "Basics of mechanical and plumbing"
+      ]
+    },
+    {
+      "name": "BIM Delivery & Documentation",
+      "items": [
+        "BIM Execution Plan (BEP) creation",
+        "Common Data Environment (CDE)",
+        "COBie",
+        "BIM estimation and bill of quantities",
+        "RFI creation and issue reports",
+        "Submission, quality and specification checklists",
+        "Minutes of meetings",
+        "Weekly and monthly status reports"
+      ]
+    },
+    {
+      "name": "Project Management & Leadership",
+      "items": [
+        "Team and project management",
+        "Project estimation and resource allocation",
+        "Hours and resource planning",
+        "Client and stakeholder communication",
+        "Conflict management and negotiation",
+        "Constructability and value engineering",
+        "Invoicing"
+      ]
+    },
+    {
+      "name": "BIM Automation & Data",
+      "items": [
+        "Dynamo scripting",
+        "Power BI reporting",
+        "Data management"
+      ]
+    },
+    {
+      "name": "Professional Skills",
+      "items": [
+        "Critical thinking and attention to detail",
+        "Professionalism and ethics",
+        "Innovation and adaptability",
+        "Collaboration in BIM/MEP context",
+        "Time management and problem solving",
+        "Communication and interpersonal skills"
+      ]
+    }
   ],
   "software": [
-    { "name": "Autodesk Revit" }, { "name": "Autodesk Navisworks" }, { "name": "AutoCAD" },
-    { "name": "Autodesk Fabrication" }, { "name": "Autodesk BIM 360" }, { "name": "Autodesk Construction Cloud" },
-    { "name": "Aconex" }, { "name": "Procore" }, { "name": "Bluebeam Revu" }, { "name": "Trimble Point" },
-    { "name": "Dynamo" }, { "name": "Power BI" }, { "name": "Autodesk Forma" }, { "name": "Photoshop" }, { "name": "MS Office" }
+    {
+      "name": "Autodesk Revit"
+    },
+    {
+      "name": "Autodesk Navisworks"
+    },
+    {
+      "name": "AutoCAD"
+    },
+    {
+      "name": "Autodesk Fabrication"
+    },
+    {
+      "name": "Autodesk BIM 360"
+    },
+    {
+      "name": "Autodesk Construction Cloud"
+    },
+    {
+      "name": "Aconex"
+    },
+    {
+      "name": "Procore"
+    },
+    {
+      "name": "Bluebeam Revu"
+    },
+    {
+      "name": "Trimble Point"
+    },
+    {
+      "name": "Dynamo"
+    },
+    {
+      "name": "Power BI"
+    },
+    {
+      "name": "Autodesk Forma"
+    },
+    {
+      "name": "Photoshop"
+    },
+    {
+      "name": "MS Office"
+    }
   ]
 }

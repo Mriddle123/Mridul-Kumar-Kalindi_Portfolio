@@ -1,5 +1,5 @@
 {
-  "_schema": "Source: Latest Resume (05-26). Entries are in reverse-chronological order. Ambiguities are listed in the message, not here.",
+  "_schema": "Entries are in reverse-chronological order.",
   "entries": [
     {
       "company": "Intelligence Consulting Engineers",
@@ -12,7 +12,9 @@
         "Rack elevations, fibre and data outlet schedules, structured cabling and network design, delivered as accurate, coordinated and construction-ready outputs."
       ],
       "achievements": [],
-      "projects": ["google-data-centre"]
+      "projects": [
+        "google-data-centre"
+      ]
     },
     {
       "company": "Pinnacle Infotech Solutions",
@@ -26,7 +28,14 @@
         "Skilled in QA, compliance, workflow management and timely delivery of construction-ready BIM outputs."
       ],
       "achievements": [],
-      "projects": ["five-forks", "allander-leisure-centre", "first-light-pavilion", "emanuel-community-school", "mayo-clinic-east-expansion", "banner-ocotillo-medical-center"]
+      "projects": [
+        "five-forks",
+        "allander-leisure-centre",
+        "first-light-pavilion",
+        "emanuel-community-school",
+        "mayo-clinic-east-expansion",
+        "banner-ocotillo-medical-center"
+      ]
     },
     {
       "company": "Pinnacle Infotech Solutions",
@@ -40,7 +49,9 @@
         "Ensured clash-free and compliant designs and supported team training for successful project delivery."
       ],
       "achievements": [],
-      "projects": ["avenues-riyadh"]
+      "projects": [
+        "avenues-riyadh"
+      ]
     }
   ]
 }
