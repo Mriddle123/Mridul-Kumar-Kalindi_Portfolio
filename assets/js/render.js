@@ -237,26 +237,62 @@ const Content = (() => {
   document.addEventListener("DOMContentLoaded", render);
 })();
 
-// Licences and certifications: grouped cards
+// Licences and certifications: filterable credential cards
 (() => {
-  const { el, getJSON } = Content;
-  const render = async () => {
-    const data = await getJSON("data/certifications.json");
-    const root = document.getElementById("cert-grid");
-    if (!data || !root) return;
-    data.groups.forEach((g) => {
-      const card = el("article", { class: "card cert-card" });
-      card.append(el("h3", {}, g.name));
-      const ul = el("ul", { class: "cert-list" });
-      g.items.forEach((c) => {
-        const li = el("li");
-        li.append(el("strong", {}, c.title));
-        li.append(el("span", { class: "cert-meta" }, `${c.issuer} · ${c.issued}`));
-        ul.append(li);
-      });
-      card.append(ul);
-      root.append(card);
-    });
+  const CATEGORIES = { bim: "BIM & ISO 19650", mep: "MEP / Revit", dc: "Data Centre & ICT", pm: "Project Management" };
+  const FILTERS = [["bim", "BIM & Standards"], ["mep", "MEP & Revit"], ["dc", "Data Centre & ICT"], ["pm", "Management"]];
+  const make = (tag, attrs = {}, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    n.append(...kids);
+    return n;
   };
-  document.addEventListener("DOMContentLoaded", render);
+  const isHttps = (u) => { try { return new URL(u).protocol === "https:"; } catch { return false; } };
+  const extLink = (href, text) => make("a", { class: "cred-link", href, target: "_blank", rel: "noopener noreferrer" },
+    text, make("span", { class: "sr-only" }, " (opens in a new tab)"));
+
+  const credentialCard = (c) => {
+    const meta = make("dl", { class: "cred-meta" });
+    const row = (label, value) => meta.append(make("div", {}, make("dt", {}, label), make("dd", {}, value)));
+    row("Issued", c.issued);
+    if (c.credentialId) row("Credential ID", c.credentialId);
+
+    const foot = make("div", { class: "cred-foot" }, make("span", { class: "cat-pill" }, CATEGORIES[c.key]));
+    if (c.verifyUrl && isHttps(c.verifyUrl)) foot.append(extLink(c.verifyUrl, "Verify credential ↗"));
+    if (c.certificateUrl && isHttps(c.certificateUrl)) foot.append(extLink(c.certificateUrl, "View certificate ↗"));
+
+    return make("article", { class: "cred-card", "data-cat": c.key },
+      make("div", { class: "cred-head" },
+        make("span", { class: "cred-mark", "aria-hidden": "true" }, c.mark),
+        make("span", { class: "cred-badge", role: "img", "aria-label": "Recorded credential", title: "Recorded credential" }, "✓")),
+      make("h3", { class: "cred-title" }, c.title),
+      make("p", { class: "cred-issuer" }, c.issuer),
+      meta, foot);
+  };
+
+  const init = async () => {
+    const data = await Content.getJSON("data/certifications.json");
+    const grid = document.getElementById("cert-grid");
+    const bar = document.getElementById("cert-filters");
+    const status = document.getElementById("cert-status");
+    if (!data || !grid) return;
+    const items = data.groups.flatMap((g) => g.items.map((it) => ({ ...it, key: g.key })));
+    const count = (f) => (f === "all" ? items.length : items.filter((i) => i.key === f).length);
+
+    const show = (f) => {
+      const shown = items.filter((i) => f === "all" || i.key === f);
+      grid.replaceChildren(...shown.map(credentialCard));
+      if (bar) bar.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === f)));
+      if (status) status.textContent = `Showing ${shown.length} of ${items.length} credentials.`;
+    };
+    if (bar) {
+      for (const [f, label] of [["all", "All"], ...FILTERS]) {
+        const b = make("button", { type: "button", "data-filter": f, "aria-pressed": "false" }, `${label} (${count(f)})`);
+        b.addEventListener("click", () => show(f));
+        bar.append(b);
+      }
+    }
+    show("all");
+  };
+  document.addEventListener("DOMContentLoaded", init);
 })();
