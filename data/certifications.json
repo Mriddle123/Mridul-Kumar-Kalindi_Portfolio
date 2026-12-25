@@ -8,38 +8,56 @@
           "title": "Level 3 Information Manager – ISO 19650 Expert",
           "issuer": "Plannerly",
           "issued": "May 2026",
-          "mark": "PL"
+          "mark": "PL",
+          "shortTitle": "Information Manager · Level 3",
+          "shortIssuer": "Plannerly",
+          "band": "CERTIFIED"
         },
         {
           "title": "Level 2 Information Manager – Advanced",
           "issuer": "Plannerly",
           "issued": "May 2026",
-          "mark": "PL"
+          "mark": "PL",
+          "shortTitle": "Information Manager · Level 2",
+          "shortIssuer": "Plannerly",
+          "band": "CERTIFIED"
         },
         {
           "title": "Level 1 Information Manager – Basics",
           "issuer": "Plannerly",
           "issued": "May 2026",
           "mark": "PL",
-          "credentialId": "d85f895cbd47b633"
+          "credentialId": "d85f895cbd47b633",
+          "shortTitle": "Information Manager · Level 1",
+          "shortIssuer": "Plannerly",
+          "band": "CERTIFIED"
         },
         {
           "title": "BIM Manager: Managing Revit",
           "issuer": "LinkedIn",
           "issued": "Jun 2025",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "BIM Manager: Managing Revit",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "BIM Collaborate Pro Essential Training (2021)",
           "issuer": "LinkedIn",
           "issued": "Jun 2025",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "BIM Collaborate Pro",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "Introduction to ISO Global BIM Standards",
           "issuer": "LinkedIn",
           "issued": "Jun 2025",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "ISO Global BIM Standards",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         }
       ],
       "key": "bim"
@@ -51,49 +69,73 @@
           "title": "Revit: Creating C# Plugins",
           "issuer": "LinkedIn",
           "issued": "Aug 2026",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "Revit C# Plugins",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "Revit: Fire-Alarm Systems Design",
           "issuer": "LinkedIn",
           "issued": "Jun 2025",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "Fire-Alarm Systems Design",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "Cert Prep: Revit for Electrical Design Professional",
           "issuer": "LinkedIn",
           "issued": "Jun 2025",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "Revit Electrical Design",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "Cert Prep: Revit MEP Electrical Certified Professional",
           "issuer": "LinkedIn",
           "issued": "Jun 2025",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "Revit MEP Electrical",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "Creating and Modifying Objects with Accuracy for Design and Drafting",
           "issuer": "Autodesk",
           "issued": "Jul 2022",
-          "mark": "A"
+          "mark": "A",
+          "shortTitle": "Creating & Modifying Objects",
+          "shortIssuer": "Autodesk",
+          "band": "COMPLETED"
         },
         {
           "title": "Technical Drawing for Design and Drafting",
           "issuer": "Autodesk",
           "issued": "Jul 2022",
-          "mark": "A"
+          "mark": "A",
+          "shortTitle": "Technical Drawing",
+          "shortIssuer": "Autodesk",
+          "band": "COMPLETED"
         },
         {
           "title": "Power BI and BIM: Analysis and Visualization",
           "issuer": "LinkedIn",
           "issued": "Jun 2025",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "Power BI & BIM",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "Introduction to Digital Twins",
           "issuer": "LinkedIn",
           "issued": "Jun 2025",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "Digital Twins",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         }
       ],
       "key": "mep"
@@ -105,19 +147,28 @@
           "title": "Cisco Networking Foundations: Fundamentals of Cisco Networking",
           "issuer": "LinkedIn",
           "issued": "Mar 2026",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "Cisco Networking Fundamentals",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "Cisco Networking Foundations: Switching and Routing",
           "issuer": "LinkedIn",
           "issued": "Mar 2026",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "Cisco Switching & Routing",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "VMware vSphere 8 Certified Technical Associate – Data Center Virtualization (VCTA-DCV) Cert Prep",
           "issuer": "LinkedIn",
           "issued": "Mar 2026",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "VMware vSphere 8",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         }
       ],
       "key": "dc"
@@ -129,25 +180,37 @@
           "title": "Construction Management Foundations",
           "issuer": "LinkedIn",
           "issued": "Jun 2025",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "Construction Management",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "LEED Green Associate Cert Prep",
           "issuer": "LinkedIn",
           "issued": "Aug 2026",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "LEED Green Associate",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "Scrum: Advanced",
           "issuer": "LinkedIn",
           "issued": "May 2026",
-          "mark": "in"
+          "mark": "in",
+          "shortTitle": "Scrum: Advanced",
+          "shortIssuer": "LinkedIn",
+          "band": "COMPLETED"
         },
         {
           "title": "Interpersonal Effectiveness: Skill and Attitude Enhancement",
           "issuer": "Indian Institute of Management Kozhikode (MDP)",
           "issued": "Nov 2024",
-          "mark": "IIMK"
+          "mark": "IIMK",
+          "shortTitle": "Interpersonal Effectiveness",
+          "shortIssuer": "IIM Kozhikode",
+          "band": "COMPLETED"
         }
       ],
       "key": "pm"

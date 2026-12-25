@@ -275,38 +275,81 @@ const Content = (() => {
   document.addEventListener("DOMContentLoaded", render);
 })();
 
-// Licences and certifications: filterable credential cards
+// Licences and certifications: scalloped seal badges with ribbon tails
 (() => {
-  const CATEGORIES = { bim: "BIM & ISO 19650", mep: "MEP / Revit", dc: "Data Centre & ICT", pm: "Project Management" };
-  const FILTERS = [["bim", "BIM & Standards"], ["mep", "MEP & Revit"], ["dc", "Data Centre & ICT"], ["pm", "Management"]];
-  const make = (tag, attrs = {}, ...kids) => {
+  const FILTERS = [["all", "All"], ["bim", "BIM & ISO 19650"], ["mep", "MEP & Revit"], ["dc", "Data Centre & ICT"], ["pm", "Management"]];
+  const NS = "http://www.w3.org/2000/svg";
+  const mk = (tag, attrs = {}, ...kids) => {
     const n = document.createElement(tag);
     for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
     n.append(...kids);
     return n;
   };
+  const svgEl = (tag, attrs = {}, ...kids) => {
+    const n = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    n.append(...kids);
+    return n;
+  };
   const isHttps = (u) => { try { return new URL(u).protocol === "https:"; } catch { return false; } };
-  const extLink = (href, text) => make("a", { class: "cred-link", href, target: "_blank", rel: "noopener noreferrer" },
-    text, make("span", { class: "sr-only" }, " (opens in a new tab)"));
 
-  const credentialCard = (c) => {
-    const meta = make("dl", { class: "cred-meta" });
-    const row = (label, value) => meta.append(make("div", {}, make("dt", {}, label), make("dd", {}, value)));
+  // Scalloped rim: a circle whose radius ripples 14 times around the edge
+  const scallop = (cx, cy, R, amp, waves) => {
+    const pts = [];
+    for (let i = 0; i <= 360; i++) {
+      const t = (i / 360) * Math.PI * 2, r = R + amp * Math.cos(waves * t);
+      pts.push(`${(cx + r * Math.cos(t)).toFixed(2)} ${(cy + r * Math.sin(t)).toFixed(2)}`);
+    }
+    return "M" + pts.join(" L") + " Z";
+  };
+  // Split a short label into at most two lines
+  const wrap = (text, max = 18) => {
+    const lines = []; let cur = "";
+    for (const w of String(text).split(" ")) {
+      const next = cur ? `${cur} ${w}` : w;
+      if (next.length > max && cur) { lines.push(cur); cur = w; } else cur = next;
+    }
+    if (cur) lines.push(cur);
+    return lines.slice(0, 2);
+  };
+
+  function seal(c) {
+    const titleId = `seal-t-${c.uid}`, descId = `seal-d-${c.uid}`;
+    const band = svgEl("text", { x: 100, y: 112, "text-anchor": "middle", class: "seal-band-text" }, document.createTextNode(c.band));
+    const root = svgEl("svg", { viewBox: "0 0 200 240", class: "seal-svg", role: "img", "aria-labelledby": `${titleId} ${descId}`, focusable: "false" },
+      svgEl("title", { id: titleId }, document.createTextNode(`${c.title}, ${c.issuer}, ${c.band.toLowerCase()}`)),
+      svgEl("desc", { id: descId }, document.createTextNode(`Issued ${c.issued}`)),
+      svgEl("path", { class: "seal-ribbon", d: "M62 150 H138 V232 L100 214 L62 232 Z" }),
+      svgEl("path", { class: "seal-outer", d: scallop(100, 100, 90, 5, 14) }),
+      svgEl("circle", { class: "seal-ring", cx: 100, cy: 100, r: 78 }),
+      svgEl("circle", { class: "seal-face", cx: 100, cy: 100, r: 72 }),
+      svgEl("text", { x: 100, y: 56, "text-anchor": "middle", class: "seal-mono" }, document.createTextNode(c.mark)),
+      svgEl("text", { x: 100, y: 70, "text-anchor": "middle", class: "seal-issuer" }, document.createTextNode(c.shortIssuer.toUpperCase())),
+      svgEl("rect", { class: "seal-band", x: 26, y: 92, width: 148, height: 30 }),
+      band);
+    wrap(c.shortTitle).forEach((line, i) =>
+      root.append(svgEl("text", { x: 100, y: 142 + i * 11, "text-anchor": "middle", class: "seal-title" }, document.createTextNode(line))));
+    return root;
+  }
+
+  function badge(c) {
+    const meta = mk("dl", { class: "badge-meta" });
+    const row = (label, value) => meta.append(mk("div", {}, mk("dt", {}, label), mk("dd", {}, value)));
     row("Issued", c.issued);
     if (c.credentialId) row("Credential ID", c.credentialId);
 
-    const foot = make("div", { class: "cred-foot" }, make("span", { class: "cat-pill" }, CATEGORIES[c.key]));
-    if (c.verifyUrl && isHttps(c.verifyUrl)) foot.append(extLink(c.verifyUrl, "Verify credential ↗"));
-    if (c.certificateUrl && isHttps(c.certificateUrl)) foot.append(extLink(c.certificateUrl, "View certificate ↗"));
+    const caption = mk("figcaption", { class: "badge-caption" },
+      mk("h3", { class: "badge-title" }, c.title),
+      mk("p", { class: "badge-issuer" }, c.issuer),
+      meta);
+    if (c.verifyUrl && isHttps(c.verifyUrl)) caption.append(mk("a", { class: "cred-link", href: c.verifyUrl, target: "_blank", rel: "noopener noreferrer" },
+      "Verify credential ↗", mk("span", { class: "sr-only" }, " (opens in a new tab)")));
+    if (c.certificateUrl && isHttps(c.certificateUrl)) caption.append(mk("a", { class: "cred-link", href: c.certificateUrl, target: "_blank", rel: "noopener noreferrer" },
+      "View certificate ↗", mk("span", { class: "sr-only" }, " (opens in a new tab)")));
 
-    return make("article", { class: "cred-card", "data-cat": c.key },
-      make("div", { class: "cred-head" },
-        make("span", { class: "cred-mark", "aria-hidden": "true" }, c.mark),
-        make("span", { class: "cred-badge", role: "img", "aria-label": "Recorded credential", title: "Recorded credential" }, "✓")),
-      make("h3", { class: "cred-title" }, c.title),
-      make("p", { class: "cred-issuer" }, c.issuer),
-      meta, foot);
-  };
+    return mk("article", { class: "cert-badge", "data-cat": c.key },
+      mk("figure", { class: "seal-figure" }, seal(c), caption));
+  }
 
   const init = async () => {
     const data = await Content.getJSON("data/certifications.json");
@@ -315,17 +358,19 @@ const Content = (() => {
     const status = document.getElementById("cert-status");
     if (!data || !grid) return;
     const items = data.groups.flatMap((g) => g.items.map((it) => ({ ...it, key: g.key })));
+    items.forEach((it, i) => { it.uid = i; });
     const count = (f) => (f === "all" ? items.length : items.filter((i) => i.key === f).length);
 
     const show = (f) => {
       const shown = items.filter((i) => f === "all" || i.key === f);
-      grid.replaceChildren(...shown.map(credentialCard));
+      grid.replaceChildren(...shown.map(badge));
       if (bar) bar.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === f)));
       if (status) status.textContent = `Showing ${shown.length} of ${items.length} credentials.`;
     };
     if (bar) {
-      for (const [f, label] of [["all", "All"], ...FILTERS]) {
-        const b = make("button", { type: "button", "data-filter": f, "aria-pressed": "false" }, `${label} (${count(f)})`);
+      bar.replaceChildren();
+      for (const [f, label] of FILTERS) {
+        const b = mk("button", { type: "button", "data-filter": f, "aria-pressed": "false" }, `${label} (${count(f)})`);
         b.addEventListener("click", () => show(f));
         bar.append(b);
       }
