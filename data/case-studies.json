@@ -1,0 +1,272 @@
+{
+  "_schema": "Case studies: keyed by project id (must match projects.json). Fields: role, standards, scope[], challenges[], deliverables[], media[] (image/video/pdf items, see README).",
+  "cases": {
+    "avenues-riyadh": {
+      "role": "Lead BIM Coordinator (Electrical), 2022 – 2025",
+      "standards": "ISO 19650 information management | Federated model integration | Onsite MEP coordination",
+      "scope": [
+        "Led onsite electrical and multi-disciplinary MEP coordination for a high-complexity retail megaproject",
+        "Managed automated and manual clash detection, federated model integration and design validation under ISO 19650",
+        "Coordinated with international consultants, subcontractors and vendors to resolve constructability issues"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "Federated 3D models",
+        "Shop drawings",
+        "BIM Execution Plan implementation",
+        "Monthly construction progress reports"
+      ],
+      "media": []
+    },
+    "ymca-505-richmond": {
+      "role": "[CONFIRM job title and dates]",
+      "standards": "Multi-trade MEP & ACS coordination | Navisworks clash detection | Shop drawings",
+      "scope": [
+        "End-to-end MEP BIM modelling and construction-ready shop drawing production",
+        "Multi-disciplinary clash detection across MEP and architectural, civil and structural trades in Navisworks Manage"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "MEP BIM models",
+        "Construction-ready shop drawings",
+        "Clash reports"
+      ],
+      "media": []
+    },
+    "cboe-chicago-hq": {
+      "role": "[CONFIRM job title and dates]",
+      "standards": "Revit MEP | Navisworks coordination | Custom parametric content creation",
+      "scope": [
+        "Directed MEP BIM modelling and multi-trade clash coordination in Revit MEP and Navisworks",
+        "Managed direct client communications",
+        "Developed custom parametric Revit families to project corporate and technical standards"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "Coordinated MEP models",
+        "Custom parametric Revit families"
+      ],
+      "media": []
+    },
+    "ab-group-convenience-store": {
+      "role": "[CONFIRM job title and dates]",
+      "standards": "3D electrical BIM | Parametric standardisation | RFI management",
+      "scope": [
+        "Produced detailed 3D electrical BIM models in Revit MEP",
+        "Interdisciplinary clash coordination",
+        "Managed client communications, technical RFIs and parametric family libraries"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "3D electrical BIM models",
+        "Parametric family libraries"
+      ],
+      "media": []
+    },
+    "mayo-clinic-east-expansion": {
+      "role": "Team Lead (Spool) & Team Member, 2019",
+      "standards": "LOD 400 fabrication-ready BIM | Spool drawings | Quality assurance",
+      "scope": [
+        "Developed LOD 400 fabrication-ready BIM and spool models for healthcare MEP systems",
+        "Managed client coordination, formal RFI tracking and technical submittals"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "Shop drawings",
+        "Ductwork and pipework spool drawings",
+        "Sleeve drawings",
+        "Bills of materials",
+        "RFIs and quality checks"
+      ],
+      "media": []
+    },
+    "banner-ocotillo-medical-center": {
+      "role": "Team Lead (Spool) & Team Member, 2018",
+      "standards": "LOD 400 fabrication-ready BIM | Spooling | QA/QC compliance",
+      "scope": [
+        "Authored LOD 400 MEP BIM models and fabrication spool packages to healthcare quality and code standards",
+        "Led client coordination, RFI resolution and submittal documentation"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "Shop drawings",
+        "Ductwork and pipework spool drawings",
+        "Sleeve drawings",
+        "Bills of materials",
+        "RFIs and quality checks"
+      ],
+      "media": []
+    },
+    "honorhealth-sonoran-crossing": {
+      "role": "[CONFIRM job title and dates]",
+      "standards": "LOD 400 fabrication-ready BIM | Spool drawings | Client coordination",
+      "scope": [
+        "Delivered LOD 400 BIM and spool models for mission-critical MEP systems",
+        "Coordinated RFIs, design clarifications and technical documentation with stakeholders"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "LOD 400 BIM models",
+        "Spool drawings",
+        "Fabrication-ready outputs"
+      ],
+      "media": []
+    },
+    "five-forks": {
+      "role": "Project Manager, 2024 – 2025",
+      "standards": "End-to-end BIM execution | Electrical and telecom routing | Site utilities",
+      "scope": [
+        "Managed end-to-end BIM execution, delivering clash-free MEP coordination and on-schedule milestones",
+        "Led conduit routing, underground duct bank modelling, site utility integration and fixture modelling per the client BEP",
+        "Ran model health checks, issue management and coordination meetings across all MEP trades"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "BIM Execution Plan (BEP)",
+        "Coordination logs and issue registers",
+        "Version-controlled BIM documentation"
+      ],
+      "media": []
+    },
+    "marianas-high-school": {
+      "role": "[CONFIRM job title and dates]",
+      "standards": "LOD 400 BIM | Spool modelling | RFI and submittal management",
+      "scope": [
+        "Developed LOD 400 BIM and spool models for MEP systems to enable off-site fabrication",
+        "Managed client coordination, RFI workflows and quality-controlled documentation"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "LOD 400 BIM models",
+        "Spool models",
+        "Submittal documentation"
+      ],
+      "media": []
+    },
+    "north-stem-high-school": {
+      "role": "[CONFIRM job title and dates]",
+      "standards": "LOD 400 BIM | Fabrication outputs | QA/QC compliance",
+      "scope": [
+        "Produced LOD 400 fabrication-ready MEP models and spool packages",
+        "Oversaw client coordination, RFI resolution and deliverable tracking"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "LOD 400 MEP models",
+        "Spool packages"
+      ],
+      "media": []
+    },
+    "emanuel-community-school": {
+      "role": "Team Lead (Electrical), 2019",
+      "standards": "Electrical BIM supervision | Clash coordination | Document control",
+      "scope": [
+        "Supervised electrical BIM model development and multidisciplinary clash coordination",
+        "Created parametric and generic families to submittals; developed Revit models from LOD 300 to LOD 500",
+        "Managed input documents and RFIs in BIM 360 CDE"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "Revit BIM models (LOD 300–500)",
+        "Parametric families",
+        "Formal documentation control"
+      ],
+      "media": []
+    },
+    "first-light-pavilion": {
+      "role": "Team Lead (Electrical), 2020",
+      "standards": "Electrical BIM team leadership | Value engineering | Construction approval models",
+      "scope": [
+        "Led the electrical BIM team across 3D modelling, spatial coordination and shop drawing production within a complex curved-shell geometry",
+        "Reviewed consultant designs and proposed value engineering; raised RFIs on specification discrepancies"
+      ],
+      "challenges": [
+        "Complex curved-shell geometry for electrical routing and coordination"
+      ],
+      "deliverables": [
+        "Clash-free models for construction approval",
+        "Shop and installation drawings",
+        "Clash reports"
+      ],
+      "media": []
+    },
+    "allander-leisure-centre": {
+      "role": "Project Manager, 2021",
+      "standards": "LOD 300–500 MEP coordination | Resource management | QA reviews",
+      "scope": [
+        "Supervised resource allocation and multi-disciplinary MEP coordination from LOD 300 through LOD 500",
+        "Ran comprehensive QA reviews of electrical and telecom systems, with partial review of mechanical and plumbing",
+        "Managed RFIs and model integrity audits; led client and stakeholder communication"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "Layout and clash reports",
+        "Delivery plan schedule",
+        "Task estimates"
+      ],
+      "media": []
+    },
+    "spring-street-residential": {
+      "role": "[CONFIRM job title and dates]",
+      "standards": "BIM project setup | Conduit and duct bank modelling",
+      "scope": [
+        "Led BIM project setup and template configuration",
+        "Modelled conduit routing and underground duct banks for electrical and telecom services"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "Conduit and duct bank models",
+        "Clash-free coordinated model"
+      ],
+      "media": []
+    },
+    "city-of-rapid-city": {
+      "role": "[CONFIRM job title and dates]",
+      "standards": "MEP BIM modelling | Shop drawings | Navisworks coordination",
+      "scope": [
+        "Executed BIM modelling and shop drawing preparation for MEP systems",
+        "Conducted clash coordination in Navisworks and tracked technical RFIs"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "MEP BIM models",
+        "Shop drawings",
+        "Clash coordination reports"
+      ],
+      "media": []
+    },
+    "morgen-wonen-woollensbrook": {
+      "role": "[CONFIRM job title and dates]",
+      "standards": "Electrical modelling | Multidisciplinary coordination | Design validation",
+      "scope": [
+        "Managed electrical BIM modelling and multidisciplinary coordination in Revit and Navisworks",
+        "Created custom families and carried out design validation"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "Electrical BIM models",
+        "Custom Revit families",
+        "Validated design outputs"
+      ],
+      "media": []
+    },
+    "google-data-centre": {
+      "role": "Project Manager / ICT Engineer, 2025 – Present",
+      "standards": "ICT BIM modelling | Coordination through IFC stage",
+      "scope": [
+        "ICT BIM modelling and coordination, including fibre routing, conduit layouts, rack elevations and networking device planning",
+        "Standardised views, sheets and schedules across plan, elevation, section and 3D views",
+        "QA/QC checks and parameter management for submission-ready deliverables"
+      ],
+      "challenges": [],
+      "deliverables": [
+        "ICT coordination models",
+        "Design drawings through IFC stage",
+        "Rack elevations",
+        "Fibre and data outlet schedules",
+        "Structured cabling and network design"
+      ],
+      "media": []
+    }
+  }
+}

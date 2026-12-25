@@ -136,3 +136,25 @@ blockquote { margin: 0; border-left: 3px solid var(--accent-2); padding-left: 1r
 }
 .achievements { padding-left: 1.2rem; }
 .achievements li { margin-bottom: .4rem; }
+
+/* Project index and detail pages */
+.intro-note { color: var(--muted); margin: -1.5rem 0 2rem; }
+.project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.project-card { display: block; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.3rem; text-decoration: none; color: var(--text); transition: transform .25s, box-shadow .25s; }
+.project-card:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,.08); }
+.project-card h3 { margin: .4rem 0; font-size: 1.1rem; }
+.project-card p { margin: .3rem 0; font-size: .92rem; color: var(--muted); }
+.tag-label { color: var(--accent-2); text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; text-decoration: none; display: inline-block; margin-right: .5rem; }
+.badge { display: inline-block; font-size: .72rem; border: 1px solid var(--accent-2); color: var(--accent-2); padding: .1rem .5rem; border-radius: 999px; margin-top: .3rem; }
+.read-more { color: var(--accent); font-weight: 500; font-size: .9rem; }
+.detail-hero { padding: 3rem 0 2rem; }
+.detail-hero h1 { font-size: clamp(1.8rem, 4vw, 2.6rem); margin: .6rem 0 .3rem; }
+.detail-body { display: grid; grid-template-columns: 2fr 1fr; gap: 2.5rem; }
+.detail-body h3 { color: var(--accent); margin: 1.5rem 0 .4rem; font-size: 1.05rem; }
+.detail-body ul { padding-left: 1.2rem; }
+.detail-side .card { position: sticky; top: 90px; }
+.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; flex-wrap: wrap; }
+@media (max-width: 860px) {
+  .detail-body { grid-template-columns: 1fr; }
+  .detail-side .card { position: static; }
+}
