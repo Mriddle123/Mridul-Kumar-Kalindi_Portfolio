@@ -1,18 +1,18 @@
 {
-  "_schema": "groups: [{ name, items[] }]. software: [{ name, icon }] where icon is a path in assets/icons/ (optional).",
+  "_schema": "Source: Latest Resume (05-26), Work Profile and Software sections.",
   "groups": [
-    { "name": "Electrical Engineering", "items": ["Power & lighting design", "Emergency lighting", "Fire alarm systems"] },
-    { "name": "ELV Engineering", "items": ["CCTV", "Access control", "BMS", "Public address & voice alarm", "Structured cabling"] },
-    { "name": "ICT & Telecom", "items": ["ICT layouts", "Network infrastructure", "Cable tray design"] },
-    { "name": "Data Centre Infrastructure", "items": ["IT room layouts", "Rack elevations", "IDF enlarged room models"] },
-    { "name": "MEPF BIM & Coordination", "items": ["Multidisciplinary coordination", "Clash resolution", "Model-to-drawing checks"] },
-    { "name": "Project Management & QA/QC", "items": ["Resource allocation", "Client coordination", "QA/QC management"] },
-    { "name": "BIM Automation", "items": ["Dynamo scripting", "Power BI reporting"] }
+    { "name": "Electrical Engineering", "items": ["Power and containment", "Lighting and emergency lighting", "Earthing and lightning", "Solar", "Electrical circuiting", "Panel and load schedules", "Single line and riser diagrams", "Voltage drop calculation", "Electrical enlarge rooms"] },
+    { "name": "ELV & Security", "items": ["Fire alarm", "PAVA (public address and voice alarm)", "CCTV", "Security", "BMS / IBMS layout modelling"] },
+    { "name": "ICT & Telecom", "items": ["Structured cabling", "Rack elevations", "IDF enlarge rooms", "Fibre routing", "Conduit layouts", "Networking device planning"] },
+    { "name": "Data Centre Infrastructure", "items": ["ICT design through IFC", "Fibre and data outlet schedules", "Network design"] },
+    { "name": "MEPF BIM & Coordination", "items": ["3D modelling", "Parametric family creation", "Clash coordination and clash reports", "Shop, sleeve and spool drawings", "As-built drawings", "BIM Execution Plans (BEP)", "Plumbing and HVAC layouts", "Working to LOD 300 to 500, ISO 19650"] },
+    { "name": "Project Management & QA/QC", "items": ["BIM setup and submission planning", "Team and resource allocation", "Project estimation", "Quality checks and QA/QC reports", "RFI creation", "Bill of quantities", "Client and stakeholder communication"] },
+    { "name": "BIM Automation & Data", "items": ["Dynamo", "Programming and automation", "Power BI reporting", "Data management"] }
   ],
   "software": [
-    { "name": "Autodesk Revit" }, { "name": "AutoCAD" }, { "name": "Navisworks" },
-    { "name": "Autodesk Construction Cloud" }, { "name": "BIM 360" }, { "name": "Bluebeam Revu" },
-    { "name": "Autodesk Fabrication" }, { "name": "Dynamo" }, { "name": "Power BI" },
-    { "name": "Aconex" }, { "name": "Photoshop" }, { "name": "MS Office" }
+    { "name": "Autodesk Revit" }, { "name": "Autodesk Navisworks" }, { "name": "AutoCAD" },
+    { "name": "Autodesk BIM 360" }, { "name": "Autodesk Forma" }, { "name": "Autodesk Fabrication" },
+    { "name": "Dynamo" }, { "name": "Bluebeam" }, { "name": "Aconex" }, { "name": "Power BI" },
+    { "name": "Photoshop" }, { "name": "MS Office" }
   ]
 }
