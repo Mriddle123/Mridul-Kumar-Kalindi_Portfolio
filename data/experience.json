@@ -1,0 +1,25 @@
+{
+  "_schema": "Each entry: company, title, location, start, end, responsibilities[], achievements[], projects[] (project ids from projects.json). Replace all [CONFIRM] values from your resume.",
+  "entries": [
+    {
+      "company": "Intelligent Consulting Engineers",
+      "title": "[CONFIRM TITLE]",
+      "location": "[CONFIRM LOCATION]",
+      "start": "[CONFIRM]",
+      "end": "[CONFIRM]",
+      "responsibilities": ["[CONFIRM responsibilities from resume]"],
+      "achievements": ["[CONFIRM verified achievements]"],
+      "projects": ["google-data-centre"]
+    },
+    {
+      "company": "Pinnacle Infotech Solutions",
+      "title": "[CONFIRM TITLE]",
+      "location": "[CONFIRM LOCATION]",
+      "start": "[CONFIRM]",
+      "end": "[CONFIRM]",
+      "responsibilities": ["[CONFIRM responsibilities from resume]"],
+      "achievements": [],
+      "projects": []
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "_schema": "Each project: id (matches folder in projects/), title, location, category (one of the categories in gallery.json), role, description, scope[], challenges[], deliverables[], status ('placeholder' until verified), media[] where each item is { type: image|video|pdf|comparison, src, thumb, title, description, category, download?: true, embed?: 'youtube'|'vimeo' with id }. Missing files fall back to a placeholder automatically.",
+  "projects": [
+    {
+      "id": "google-data-centre",
+      "title": "Google Data Centre Projects",
+      "location": "[CONFIRM]",
+      "category": "data-centre",
+      "role": "[CONFIRM]",
+      "status": "placeholder",
+      "description": "[CONFIRM project description from resume and authorized samples.]",
+      "scope": [], "challenges": [], "deliverables": [],
+      "media": []
+    },
+    {
+      "id": "five-forks",
+      "title": "Five Forks Emergency Centre",
+      "location": "[CONFIRM]",
+      "category": "electrical",
+      "role": "[CONFIRM]",
+      "status": "placeholder",
+      "description": "[CONFIRM]",
+      "scope": [], "challenges": [], "deliverables": [],
+      "media": []
+    },
+    {
+      "id": "avenues-riyadh",
+      "title": "The Avenues Mall, Riyadh",
+      "location": "Riyadh, Saudi Arabia",
+      "category": "mepf-bim",
+      "role": "[CONFIRM]",
+      "status": "placeholder",
+      "description": "[CONFIRM]",
+      "scope": [], "challenges": [], "deliverables": [],
+      "media": []
+    },
+    {
+      "id": "allander-leisure-centre",
+      "title": "Allander Leisure Centre",
+      "location": "[CONFIRM - UK]",
+      "category": "mepf-bim",
+      "role": "[CONFIRM]",
+      "status": "placeholder",
+      "description": "[CONFIRM]",
+      "scope": [], "challenges": [], "deliverables": [],
+      "media": []
+    }
+  ]
+}
