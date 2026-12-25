@@ -129,3 +129,22 @@ const Content = (() => {
 
   return { el, getJSON, categoryLabel, mediaCard, renderTimeline, renderSkills, renderCases, renderGallery };
 })();
+
+// Disciplines section: one card per discipline with scope and reference standards
+(() => {
+  const renderServices = async () => {
+    const data = await Content.getJSON("data/services.json");
+    const grid = document.getElementById("discipline-grid");
+    if (!data || !grid) return;
+    data.disciplines.forEach((d) => {
+      const card = Content.el("article", { class: "card discipline-card" });
+      card.append(Content.el("h3", {}, d.name));
+      card.append(Content.el("p", {}, d.scope));
+      const tags = Content.el("ul", { class: "tag-list", "aria-label": "Reference standards" });
+      d.standards.forEach((s) => tags.append(Content.el("li", {}, s)));
+      card.append(tags);
+      grid.append(card);
+    });
+  };
+  document.addEventListener("DOMContentLoaded", renderServices);
+})();
