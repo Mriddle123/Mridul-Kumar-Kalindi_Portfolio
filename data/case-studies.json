@@ -403,17 +403,9 @@
       "media": [
         {
           "type": "image",
-          "src": "assets/images/projects/banner-ocotillo-medical-center/bmc-01-aerial.webp",
-          "thumb": "assets/images/projects/banner-ocotillo-medical-center/bmc-01-aerial-thumb.webp",
-          "title": "Aerial view at dusk",
-          "description": "Exterior of the medical centre at dusk.",
-          "category": "mepf-bim"
-        },
-        {
-          "type": "image",
-          "src": "assets/images/projects/banner-ocotillo-medical-center/banner-front.webp",
-          "thumb": "assets/images/projects/banner-ocotillo-medical-center/banner-front-thumb.webp",
-          "title": "Exterior before opening",
+          "src": "assets/images/projects/banner-ocotillo-medical-center/bmc-02-exterior.webp",
+          "thumb": "assets/images/projects/banner-ocotillo-medical-center/bmc-02-exterior-thumb.webp",
+          "title": "Exterior",
           "description": "Front elevation of the medical centre.",
           "category": "shop-drawings"
         }

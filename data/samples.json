@@ -1,0 +1,22 @@
+{
+  "_schema": "Deliverable samples. Categories: reports, scripts, plugin-videos, tricks. Each item has id, category, type (report | script | video | tip), title, description, tags[]. Reports and scripts use file (a path under assets/documents/samples/) and optional url (https). Videos use src (MP4) or embed ('youtube' or 'vimeo') with embedId, plus thumb. Tips may set mediaType ('image' or 'video') with src, thumb and optional embed. Scripts may set language.",
+  "categories": [
+    {
+      "id": "reports",
+      "label": "Work Reports & Deliverables"
+    },
+    {
+      "id": "scripts",
+      "label": "Automation Scripts"
+    },
+    {
+      "id": "plugin-videos",
+      "label": "Plugin Videos"
+    },
+    {
+      "id": "tricks",
+      "label": "Tricks & Hacks"
+    }
+  ],
+  "items": []
+}

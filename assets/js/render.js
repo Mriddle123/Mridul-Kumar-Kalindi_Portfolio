@@ -111,40 +111,78 @@ const Content = (() => {
     });
   }
 
-  // Portfolio gallery: all media from every case study, with category filters
+  // Deliverable Samples: reports, automation scripts, plugin videos and tricks, filtered by category
+  const SAMPLE_TYPES = { report: "Report", script: "Script", video: "Plugin video", tip: "Tip" };
+  const mk = (tag, attrs = {}, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
+    n.append(...kids);
+    return n;
+  };
+  const isSafeHref = (u) => typeof u === "string" && (/^assets\//.test(u) || /^https:\/\//.test(u));
+  const playable = (it) => it.type === "video" || (it.type === "tip" && !!it.mediaType && !!(it.src || it.embedId));
+  const asLightbox = (it) => ({ ...it, type: it.type === "video" ? "video" : it.mediaType });
+
+  function sampleCard(it, list) {
+    const card = mk("article", { class: "sample-card", "data-type": it.type });
+    if (playable(it)) {
+      const thumb = mk("div", { class: "sample-thumb" });
+      if (it.thumb) {
+        const img = mk("img", { src: it.thumb, alt: "", loading: "lazy" });
+        img.addEventListener("error", () => img.remove());
+        thumb.append(img);
+      }
+      const isVideo = it.type === "video";
+      thumb.append(mk("span", { class: "play-btn", "aria-hidden": "true" }, isVideo ? "▶" : "⤢"));
+      const btn = mk("button", { class: "sample-media", type: "button", "aria-label": `${isVideo ? "Play" : "View"}: ${it.title}` }, thumb);
+      btn.addEventListener("click", () => Lightbox.open(list.map(asLightbox), list.indexOf(it)));
+      card.append(btn);
+    }
+    const kicker = SAMPLE_TYPES[it.type] + (it.language ? ` · ${it.language}` : "");
+    const body = mk("div", { class: "sample-body" },
+      mk("p", { class: "sample-kicker" }, kicker),
+      mk("h3", { class: "sample-title" }, it.title),
+      mk("p", { class: "sample-desc" }, it.description || ""));
+    if (it.tags && it.tags.length) body.append(mk("ul", { class: "tag-list" }, ...it.tags.map((t) => mk("li", {}, t))));
+    card.append(body);
+
+    const foot = mk("div", { class: "sample-foot" });
+    if (it.file && isSafeHref(it.file)) {
+      const attrs = it.download ? { href: it.file, download: "" } : { href: it.file, target: "_blank", rel: "noopener noreferrer" };
+      const label = it.download ? (it.type === "script" ? "Download script" : "Download") : "Open document ↗";
+      foot.append(mk("a", { class: "cred-link", ...attrs }, label));
+    }
+    if (it.url && isSafeHref(it.url)) foot.append(mk("a", { class: "cred-link", href: it.url, target: "_blank", rel: "noopener noreferrer" }, "Source ↗"));
+    if (foot.childNodes.length) card.append(foot);
+    return card;
+  }
+
   async function renderGallery() {
-    const [idx, cs, gallery] = await Promise.all([
-      getJSON("data/projects.json"), getJSON("data/case-studies.json"), getJSON("data/gallery.json"),
-    ]);
+    const data = await getJSON("data/samples.json");
     const filters = document.getElementById("filters");
     const grid = document.getElementById("gallery");
-    if (!idx || !cs || !filters || !grid) return;
-    const allMedia = idx.projects.flatMap((p) =>
-      (cs.cases[p.id]?.media || []).map((m) => ({ ...m, project: p.title, category: m.category || p.category }))
-    );
+    const status = document.getElementById("samples-status");
+    if (!data || !filters || !grid) return;
+    const items = data.items || [];
+    const count = (id) => (id === "all" ? items.length : items.filter((i) => i.category === id).length);
 
-    const draw = (catId) => {
-      grid.innerHTML = "";
-      const items = catId === "all" ? allMedia : allMedia.filter((m) => m.category === catId);
-      if (!items.length) {
-        grid.append(el("p", { class: "empty-note" }, "Nothing to show in this category yet."));
-        return;
-      }
-      items.forEach((m, i) => grid.append(mediaCard(m, () => Lightbox.open(items, i), m.project)));
+    const show = (id) => {
+      const shown = items.filter((i) => id === "all" || i.category === id);
+      const media = shown.filter(playable);
+      grid.replaceChildren(...(shown.length
+        ? shown.map((it) => sampleCard(it, media))
+        : [mk("p", { class: "empty-note" }, "Deliverable samples will be listed here as they are published.")]));
+      filters.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === id)));
+      if (status) status.textContent = `Showing ${shown.length} sample${shown.length === 1 ? "" : "s"}.`;
     };
 
-    const makeBtn = (id, label) => {
-      const b = el("button", { type: "button", "aria-pressed": id === "all" ? "true" : "false" }, label);
-      b.addEventListener("click", () => {
-        filters.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", "false"));
-        b.setAttribute("aria-pressed", "true");
-        draw(id);
-      });
-      return b;
-    };
-    filters.append(makeBtn("all", "All"));
-    gallery.categories.filter((c) => allMedia.some((m) => m.category === c.id)).forEach((c) => filters.append(makeBtn(c.id, c.label)));
-    draw("all");
+    filters.replaceChildren();
+    for (const [id, label] of [["all", "All"], ...data.categories.map((c) => [c.id, c.label])]) {
+      const b = mk("button", { type: "button", "data-filter": id, "aria-pressed": "false" }, `${label} (${count(id)})`);
+      b.addEventListener("click", () => show(id));
+      filters.append(b);
+    }
+    show("all");
   }
 
   const sortProjects = (list) =>

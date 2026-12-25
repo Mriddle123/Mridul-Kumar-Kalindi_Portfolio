@@ -243,3 +243,24 @@ iframe.doc-preview { width: 100%; height: 420px; border: 1px solid var(--line); 
 .cred-link:hover, .cred-link:focus-visible { text-decoration: underline; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .cert-filters { margin-bottom: 1.5rem; }
+
+/* Deliverable samples */
+.sample-grid { display: grid; grid-template-columns: 1fr; gap: 1.2rem; }
+@media (min-width: 640px) { .sample-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1024px) { .sample-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.sample-card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); overflow: hidden; transition: transform .25s ease, box-shadow .25s ease; }
+.sample-card:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(0,0,0,.09); }
+.sample-media { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: pointer; }
+.sample-thumb { position: relative; aspect-ratio: 16 / 9; display: grid; place-items: center; overflow: hidden;
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+.sample-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.play-btn { position: absolute; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--accent); color: #fff; font-size: 1.05rem; box-shadow: 0 6px 16px rgba(0,0,0,.25); }
+.sample-body { padding: 1.2rem 1.3rem .8rem; flex: 1; }
+.sample-kicker { margin: 0 0 .3rem; font-size: .7rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-2); }
+.sample-title { font-size: 1.02rem; line-height: 1.35; margin: 0 0 .4rem; color: var(--text); }
+.sample-desc { margin: 0 0 .8rem; font-size: .9rem; color: var(--muted); }
+.sample-foot { display: flex; flex-wrap: wrap; gap: .6rem 1rem; padding: .8rem 1.3rem; border-top: 1px solid var(--line); }
+.sample-card[data-type="script"] .sample-kicker { color: var(--accent); }
+

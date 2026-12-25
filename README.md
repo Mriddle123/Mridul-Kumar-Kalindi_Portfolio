@@ -14,7 +14,8 @@ A static portfolio site built with HTML, CSS and vanilla JavaScript. Content is 
 | `data/experience.json` | Employment history |
 | `data/skills.json` | Skill groups and software |
 | `data/services.json` | Engineering disciplines and reference standards |
-| `data/gallery.json` | Gallery categories |
+| `data/gallery.json` | Project category labels |
+| `data/samples.json` | Deliverable samples (reports, scripts, plugin videos, tricks) |
 | `assets/images/projects/<project-id>/` | Photographs and drawings for each project |
 | `assets/documents/resume/` | Resume PDF |
 
@@ -47,7 +48,7 @@ Open http://localhost:8000.
 
 4. Set `cover` in `projects.json` to show a card and header image.
 
-Gallery filters appear only for categories that contain media.
+Deliverable samples (reports, automation scripts, plugin videos and tricks) are listed in `data/samples.json`. Their files go in `assets/documents/samples/` and `assets/videos/samples/`. Project photographs stay in the Projects section only.
 
 ## Updating the resume
 
