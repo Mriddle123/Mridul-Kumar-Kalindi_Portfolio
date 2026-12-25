@@ -212,3 +212,27 @@ const Content = (() => {
   };
   document.addEventListener("DOMContentLoaded", render);
 })();
+
+// Licences and certifications: grouped cards
+(() => {
+  const { el, getJSON } = Content;
+  const render = async () => {
+    const data = await getJSON("data/certifications.json");
+    const root = document.getElementById("cert-grid");
+    if (!data || !root) return;
+    data.groups.forEach((g) => {
+      const card = el("article", { class: "card cert-card" });
+      card.append(el("h3", {}, g.name));
+      const ul = el("ul", { class: "cert-list" });
+      g.items.forEach((c) => {
+        const li = el("li");
+        li.append(el("strong", {}, c.title));
+        li.append(el("span", { class: "cert-meta" }, `${c.issuer} · ${c.issued}`));
+        ul.append(li);
+      });
+      card.append(ul);
+      root.append(card);
+    });
+  };
+  document.addEventListener("DOMContentLoaded", render);
+})();

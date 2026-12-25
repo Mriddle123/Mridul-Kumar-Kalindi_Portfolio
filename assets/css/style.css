@@ -197,3 +197,12 @@ iframe.doc-preview { width: 100%; height: 420px; border: 1px solid var(--line); 
 .contact-cta { display: grid; gap: 1rem; align-content: start; }
 .profile-frame.is-missing::before { content: "MK"; font-family: var(--serif); font-size: 3rem; }
 .detail-body h4 { margin: 1rem 0 .4rem; font-size: .92rem; color: var(--accent); }
+
+/* Licences and certifications */
+.cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+.cert-card h3 { font-size: 1.05rem; color: var(--accent); margin: 0 0 .8rem; }
+.cert-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
+.cert-list li { border-bottom: 1px solid var(--line); padding-bottom: .6rem; }
+.cert-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.cert-list strong { display: block; font-size: .92rem; font-weight: 600; line-height: 1.35; }
+.cert-meta { display: block; color: var(--muted); font-size: .82rem; margin-top: .15rem; }

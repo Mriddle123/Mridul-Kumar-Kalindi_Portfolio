@@ -61,11 +61,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   body.append(main, side);
   root.append(body);
 
-  // Photographs and drawings (section appears only when media exists)
+  // Project images (section appears only when media exists)
   const items = c.media || [];
   if (items.length) {
     const mediaWrap = el("section", { class: "detail-media" });
-    mediaWrap.append(el("h3", { class: "sub-title" }, "Photographs and drawings"));
+    mediaWrap.append(el("h3", { class: "sub-title" }, "Project images"));
     const grid = el("div", { class: "gallery" });
     items.forEach((m, n) => grid.append(mediaCard(m, () => Lightbox.open(items, n))));
     mediaWrap.append(grid);

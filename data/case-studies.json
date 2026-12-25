@@ -35,7 +35,16 @@
         "Fibre and data outlet schedules",
         "Structured cabling and network design"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/google-data-centre/google-dc-aerial.webp",
+          "thumb": "assets/images/projects/google-data-centre/google-dc-aerial-thumb.webp",
+          "title": "Data centre aerial view",
+          "description": "Aerial view of a data centre facility.",
+          "category": "data-centre"
+        }
+      ]
     },
     "five-forks": {
       "role": "Project Manager, 2025",
@@ -72,7 +81,16 @@
         "Coordination logs and issue registers",
         "BIM Execution Plan documentation"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/five-forks/five-forks-exterior.webp",
+          "thumb": "assets/images/projects/five-forks/five-forks-exterior-thumb.webp",
+          "title": "Emergency centre exterior",
+          "description": "Completed emergency centre, exterior.",
+          "category": "mepf-bim"
+        }
+      ]
     },
     "avenues-riyadh": {
       "role": "Lead BIM Coordinator (Electrical), 2022 – 2024; Project Manager, 2025",
@@ -112,7 +130,16 @@
         "Shop drawings",
         "BIM data and monthly progress reports"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/avenues-riyadh/avenues-rendering.webp",
+          "thumb": "assets/images/projects/avenues-riyadh/avenues-rendering-thumb.webp",
+          "title": "Project rendering",
+          "description": "Design rendering of the mixed-use development.",
+          "category": "mepf-bim"
+        }
+      ]
     },
     "allander-leisure-centre": {
       "role": "Team Lead, 2021",
@@ -232,7 +259,16 @@
         "Shop and installation drawings",
         "Clash reports and specification checklists"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/first-light-pavilion/first-light-rendering.webp",
+          "thumb": "assets/images/projects/first-light-pavilion/first-light-rendering-thumb.webp",
+          "title": "Design rendering",
+          "description": "Design rendering of the pavilion within the observatory grounds.",
+          "category": "electrical"
+        }
+      ]
     },
     "emanuel-community-school": {
       "role": "Team Lead (Electrical), 2020",
@@ -266,7 +302,16 @@
         "Parametric and generic Revit families",
         "Tracked RFI and document register"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/emanuel-community-school/emanuel-rendering.webp",
+          "thumb": "assets/images/projects/emanuel-community-school/emanuel-rendering-thumb.webp",
+          "title": "Design rendering",
+          "description": "Design rendering of the school entrance.",
+          "category": "electrical"
+        }
+      ]
     },
     "mayo-clinic-east-expansion": {
       "role": "Team Lead, 2019",
@@ -307,7 +352,16 @@
         "Bills of materials",
         "RFIs and quality checks"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/mayo-clinic-east-expansion/mayo-aerial.webp",
+          "thumb": "assets/images/projects/mayo-clinic-east-expansion/mayo-aerial-thumb.webp",
+          "title": "Aerial view",
+          "description": "Completed hospital expansion at dusk.",
+          "category": "shop-drawings"
+        }
+      ]
     },
     "banner-ocotillo-medical-center": {
       "role": "Team Member, 2018",
@@ -354,6 +408,14 @@
           "title": "Aerial view at dusk",
           "description": "Exterior of the medical centre at dusk.",
           "category": "mepf-bim"
+        },
+        {
+          "type": "image",
+          "src": "assets/images/projects/banner-ocotillo-medical-center/banner-front.webp",
+          "thumb": "assets/images/projects/banner-ocotillo-medical-center/banner-front-thumb.webp",
+          "title": "Exterior before opening",
+          "description": "Front elevation of the medical centre.",
+          "category": "shop-drawings"
         }
       ]
     },
@@ -510,7 +572,16 @@
         "Spool models",
         "Quality-controlled submission documentation"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/marianas-high-school/marianas-aerial.webp",
+          "thumb": "assets/images/projects/marianas-high-school/marianas-aerial-thumb.webp",
+          "title": "Campus aerial view",
+          "description": "Aerial view of the campus.",
+          "category": "mepf-bim"
+        }
+      ]
     },
     "north-stem-high-school": {
       "role": "Team Member, 2018",
@@ -545,7 +616,16 @@
         "LOD 400 MEP models",
         "Spool packages"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/north-stem-high-school/north-stem-rendering.webp",
+          "thumb": "assets/images/projects/north-stem-high-school/north-stem-rendering-thumb.webp",
+          "title": "Design rendering",
+          "description": "Design rendering of the school frontage.",
+          "category": "shop-drawings"
+        }
+      ]
     },
     "ymca-505-richmond": {
       "role": "Team Lead, 2019",
@@ -582,7 +662,16 @@
         "Construction-ready shop drawings",
         "Clash reports"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/ymca-505-richmond/ymca-exterior.webp",
+          "thumb": "assets/images/projects/ymca-505-richmond/ymca-exterior-thumb.webp",
+          "title": "Building exterior",
+          "description": "Waterworks mixed-use building with the YMCA entrance.",
+          "category": "mepf-bim"
+        }
+      ]
     },
     "cboe-chicago-hq": {
       "role": "Team Lead, 2019",
@@ -619,7 +708,16 @@
         "Coordinated MEP models",
         "Custom parametric Revit families"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/cboe-chicago-hq/cboe-exterior.webp",
+          "thumb": "assets/images/projects/cboe-chicago-hq/cboe-exterior-thumb.webp",
+          "title": "Building exterior",
+          "description": "Headquarters building exterior, Van Buren Street.",
+          "category": "mepf-bim"
+        }
+      ]
     },
     "city-of-rapid-city": {
       "role": "Team Lead, 2019",
@@ -657,7 +755,16 @@
         "Clash coordination reports",
         "Technical RFI log"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/city-of-rapid-city/rapid-city-rendering.webp",
+          "thumb": "assets/images/projects/city-of-rapid-city/rapid-city-rendering-thumb.webp",
+          "title": "Design rendering",
+          "description": "Design rendering of the mixed-use development.",
+          "category": "mepf-bim"
+        }
+      ]
     },
     "ab-group-convenience-store": {
       "role": "Team Lead (Electrical), 2020",
@@ -689,7 +796,16 @@
         "Parametric family libraries",
         "Technical RFI log"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/ab-group-convenience-store/ab-exterior.webp",
+          "thumb": "assets/images/projects/ab-group-convenience-store/ab-exterior-thumb.webp",
+          "title": "Store exterior",
+          "description": "Completed convenience store, exterior.",
+          "category": "electrical"
+        }
+      ]
     },
     "morgen-wonen-woollensbrook": {
       "role": "Team Lead (Electrical), 2020",
@@ -721,7 +837,16 @@
         "Custom Revit families",
         "Design validation outputs"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/morgen-wonen-woollensbrook/morgen-rendering.webp",
+          "thumb": "assets/images/projects/morgen-wonen-woollensbrook/morgen-rendering-thumb.webp",
+          "title": "Design rendering",
+          "description": "Design rendering of the residential development.",
+          "category": "electrical"
+        }
+      ]
     },
     "spring-street-residential": {
       "role": "Project Manager, 2025",
@@ -755,7 +880,16 @@
         "Conduit and underground duct bank models",
         "Coordinated electrical and telecom model"
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/images/projects/spring-street-residential/spring-street-exterior.webp",
+          "thumb": "assets/images/projects/spring-street-residential/spring-street-exterior-thumb.webp",
+          "title": "Building exterior",
+          "description": "Completed residential building exterior.",
+          "category": "underground"
+        }
+      ]
     }
   }
 }

@@ -1,0 +1,130 @@
+{
+  "_schema": "Licences and certifications. Each item shows the title, issuer and issue date as recorded.",
+  "groups": [
+    {
+      "name": "BIM & ISO 19650",
+      "items": [
+        {
+          "title": "Level 3 Information Manager – ISO 19650 Expert",
+          "issuer": "Plannerly",
+          "issued": "May 2026"
+        },
+        {
+          "title": "Level 2 Information Manager – Advanced",
+          "issuer": "Plannerly",
+          "issued": "May 2026"
+        },
+        {
+          "title": "Level 1 Information Manager – Basics",
+          "issuer": "Plannerly",
+          "issued": "May 2026"
+        },
+        {
+          "title": "BIM Manager: Managing Revit",
+          "issuer": "LinkedIn",
+          "issued": "Jun 2025"
+        },
+        {
+          "title": "BIM Collaborate Pro Essential Training (2021)",
+          "issuer": "LinkedIn",
+          "issued": "Jun 2025"
+        },
+        {
+          "title": "Introduction to ISO Global BIM Standards",
+          "issuer": "LinkedIn",
+          "issued": "Jun 2025"
+        }
+      ]
+    },
+    {
+      "name": "Revit, MEP & Automation",
+      "items": [
+        {
+          "title": "Revit: Creating C# Plugins",
+          "issuer": "LinkedIn",
+          "issued": "Aug 2026"
+        },
+        {
+          "title": "Revit: Fire-Alarm Systems Design",
+          "issuer": "LinkedIn",
+          "issued": "Jun 2025"
+        },
+        {
+          "title": "Cert Prep: Revit for Electrical Design Professional",
+          "issuer": "LinkedIn",
+          "issued": "Jun 2025"
+        },
+        {
+          "title": "Cert Prep: Revit MEP Electrical Certified Professional",
+          "issuer": "LinkedIn",
+          "issued": "Jun 2025"
+        },
+        {
+          "title": "Creating and Modifying Objects with Accuracy for Design and Drafting",
+          "issuer": "Autodesk",
+          "issued": "Jul 2022"
+        },
+        {
+          "title": "Technical Drawing for Design and Drafting",
+          "issuer": "Autodesk",
+          "issued": "Jul 2022"
+        },
+        {
+          "title": "Power BI and BIM: Analysis and Visualization",
+          "issuer": "LinkedIn",
+          "issued": "Jun 2025"
+        },
+        {
+          "title": "Introduction to Digital Twins",
+          "issuer": "LinkedIn",
+          "issued": "Jun 2025"
+        }
+      ]
+    },
+    {
+      "name": "Data Centre & ICT",
+      "items": [
+        {
+          "title": "Cisco Networking Foundations: Fundamentals of Cisco Networking",
+          "issuer": "LinkedIn",
+          "issued": "Mar 2026"
+        },
+        {
+          "title": "Cisco Networking Foundations: Switching and Routing",
+          "issuer": "LinkedIn",
+          "issued": "Mar 2026"
+        },
+        {
+          "title": "VMware vSphere 8 Certified Technical Associate – Data Center Virtualization (VCTA-DCV) Cert Prep",
+          "issuer": "LinkedIn",
+          "issued": "Mar 2026"
+        }
+      ]
+    },
+    {
+      "name": "Project Management & Leadership",
+      "items": [
+        {
+          "title": "Construction Management Foundations",
+          "issuer": "LinkedIn",
+          "issued": "Jun 2025"
+        },
+        {
+          "title": "LEED Green Associate Cert Prep",
+          "issuer": "LinkedIn",
+          "issued": "Aug 2026"
+        },
+        {
+          "title": "Scrum: Advanced",
+          "issuer": "LinkedIn",
+          "issued": "May 2026"
+        },
+        {
+          "title": "Interpersonal Effectiveness: Skill and Attitude Enhancement",
+          "issuer": "Indian Institute of Management Kozhikode (MDP)",
+          "issued": "Nov 2024"
+        }
+      ]
+    }
+  ]
+}
